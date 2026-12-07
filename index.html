@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<link rel="preload" as="image" href="img/car-c1.webp" fetchpriority="high">
+<!-- Cashflow: rastreamento -->
+<script src="https://cashflow.mentoriaprocesso.com/t/p.js?w=512fe973-e6ec-4835-89b9-7968ce07c732&o=9d50706b-76be-4c41-8401-43fafa17047f" data-offer="9d50706b-76be-4c41-8401-43fafa17047f" data-nowprocket data-no-minify="1" data-no-optimize="1" data-cfasync="false" async></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farmácia Milenar · O receituário que as avós guardavam</title>
+<meta name="description" content="120 receitas de botica com as combinações, doses e segredos de preparação que as avós guardavam.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --verde:#1E5631; --verde-esc:#103A20; --verde-med:#2E7D46; --lima:#8BC34A;
+  --amarelo:#F5C542; --amarelo-esc:#E0A800; --claro:#F2F7EF; --papel:#FFFFFF;
+  --txt:#243127; --cinza:#5C6B60; --linha:#DCE7D6;
+  --serif: "Fraunces", Georgia, "Times New Roman", serif;
+  --sans: "Plus Jakarta Sans", -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);color:var(--txt);background:var(--claro);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+section{padding:52px 0}
+h1,h2,h3{font-family:var(--sans);font-weight:800;line-height:1.2}
+.hero h1,h2{font-family:var(--serif);font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.7rem;text-align:center;color:var(--verde-esc);margin-bottom:10px}
+h2 em{font-style:normal;color:var(--verde-med)}
+.sub2{text-align:center;color:var(--cinza);max-width:600px;margin:0 auto 26px}
+.btn{display:block;width:100%;max-width:340px;margin:24px auto 0;text-align:center;text-decoration:none;
+  background:linear-gradient(180deg,#FFD65C,var(--amarelo-esc));color:#1d1d1d;font-weight:900;font-size:1rem;
+  text-transform:uppercase;padding:14px 16px;border-radius:10px;box-shadow:0 6px 0 #B98900,0 12px 24px rgba(0,0,0,.18);letter-spacing:.02em}
+.btn:active{transform:translateY(3px);box-shadow:0 3px 0 #B98900}
+.pags{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:12px;font-size:.78rem;color:var(--cinza)}
+.pags span{background:#fff;border:1px solid var(--linha);border-radius:6px;padding:3px 8px;font-weight:600}
+
+/* BARRA TOPO */
+.topo{background:#C62828;font-weight:800;letter-spacing:.01em;font-size:.8rem !important;color:#fff;text-align:center;padding:10px 12px;font-size:.9rem;position:sticky;top:0;z-index:20}
+.topo a{display:inline-block;margin-left:8px;background:var(--amarelo);color:#1d1d1d;font-weight:800;text-decoration:none;padding:5px 12px;border-radius:6px;font-size:.8rem;text-transform:uppercase}
+
+/* HERO */
+.hero{background:radial-gradient(ellipse at top,#2c7346 0%,var(--verde) 45%,var(--verde-esc) 100%);color:#fff;text-align:center;padding:40px 0 46px}
+.hero .kick{display:inline-block;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;font-weight:800;color:var(--lima);margin-bottom:10px}
+.hero h1{font-size:2.35rem}
+.hero h1 .badge{display:inline-block;background:var(--amarelo);color:var(--verde-esc);font-size:1rem;padding:6px 14px;border-radius:8px;margin-top:12px;letter-spacing:.04em;vertical-align:middle}
+.hero p.lead{margin:16px auto 0;max-width:580px;color:#DDEBDD;font-size:1.08rem}
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:560px;margin:22px auto 0;text-align:left}
+.feats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:10px;padding:10px 12px;font-size:.9rem;display:flex;gap:8px;align-items:center}
+.feats b{color:var(--amarelo)}
+.mock{position:relative;width:min(290px,76%);margin:30px auto 0;aspect-ratio:3/4;border-radius:6px 14px 14px 6px;
+  background:linear-gradient(90deg,#0b2a17 0 7%,#2e6b43 7% 9%,#F4EBD6 9%);color:var(--verde-esc);
+  box-shadow:0 24px 46px rgba(0,0,0,.45);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px 16px 20px 30px;text-align:center}
+.mock .tag{position:absolute;top:14px;right:12px;background:var(--verde);color:#fff;font-size:.6rem;font-weight:800;letter-spacing:.1em;padding:4px 8px;border-radius:4px;text-transform:uppercase}
+.mock .n1{font-family:var(--serif);font-size:1.15rem;letter-spacing:.2em;text-transform:uppercase;color:var(--verde-med);margin-top:8px}
+.mock .n2{font-family:var(--serif);font-weight:700;font-size:2.3rem;line-height:1;color:var(--verde-esc)}
+.mock .n3{font-size:.72rem;margin-top:10px;color:#5b4a33;line-height:1.35}
+.mock svg{width:110px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:560px;margin:28px auto 0}
+.stats div{background:#fff;color:var(--verde-esc);border-radius:10px;padding:12px 6px;text-align:center}
+.stats b{display:block;font-size:1.5rem;line-height:1.1;color:var(--verde)}
+.stats small{font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;font-weight:700;color:var(--cinza)}
+.cond{margin-top:22px;font-size:.95rem;color:#DDEBDD}
+.cond b{color:var(--amarelo)}
+
+/* INTRO */
+.intro{background:#fff}
+.intro p{max-width:640px;margin:0 auto 12px}
+.intro .destaque{background:var(--claro);border-left:5px solid var(--verde-med);border-radius:8px;padding:14px 16px;max-width:640px;margin:18px auto 0;font-weight:600;color:var(--verde-esc)}
+
+/* PARA QUEM */
+.quem{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.quem div{background:#fff;border:1px solid var(--linha);border-radius:14px;padding:18px 14px;text-align:center}
+.quem .ic{font-size:2rem;line-height:1}
+.quem b{display:block;margin:8px 0 4px;color:var(--verde-esc)}
+.quem p{font-size:.88rem;color:var(--cinza)}
+
+/* PRATELEIRAS (módulos) */
+.faixa{background:var(--verde);color:#fff;text-align:center;padding:16px 20px;font-weight:800;font-size:1.35rem}
+.prat{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#fff;border-radius:14px;overflow:hidden;border:1px solid var(--linha)}
+.card .img{aspect-ratio:3/2;overflow:hidden;background:#e9efe4}
+.card .img img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.card:hover .img img{transform:scale(1.05)}
+.card .c{padding:12px 12px 14px}
+.card b{display:block;color:var(--verde-esc);font-size:.98rem;line-height:1.25}
+.card p{font-size:.82rem;color:var(--cinza);margin-top:4px;line-height:1.4}
+.g1{background:linear-gradient(135deg,#E3F1DA,#C7E3B6)} .g2{background:linear-gradient(135deg,#FFF1CF,#F7D98A)}
+.g3{background:linear-gradient(135deg,#E1EEF7,#BBD7EA)} .g4{background:linear-gradient(135deg,#F7E3D8,#E9BFA6)}
+.g5{background:linear-gradient(135deg,#EDE5F5,#D2C2E6)}
+
+/* BENEFÍCIOS (ícones) */
+.verdeb{background:var(--verde-esc);color:#fff}
+.verdeb h2{color:#fff}
+.verdeb .sub2{color:#CFE3CF}
+.bens{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.bens div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:14px;padding:16px;text-align:center}
+.bens .ic{font-size:1.8rem}
+.bens b{display:block;color:var(--amarelo);margin:6px 0 4px}
+.bens p{font-size:.86rem;color:#D7E8D7}
+
+/* BÓNUS */
+.bonus{display:flex;gap:14px;background:#fff;border-radius:14px;border:1px solid var(--linha);padding:14px;margin-top:14px;align-items:center}
+.capa{flex:0 0 92px;aspect-ratio:3/4;border-radius:4px 8px 8px 4px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:8px 6px 8px 12px;font-family:var(--serif);font-weight:700;font-size:.72rem;line-height:1.15;color:#fff;box-shadow:0 8px 16px rgba(0,0,0,.2)}
+.capa i{font-style:normal;font-size:1.4rem;margin-bottom:4px}
+.c1{background:linear-gradient(90deg,#0b2a17 0 9%,#3c7a4f 9%)} .c2{background:linear-gradient(90deg,#2b2350 0 9%,#5a4a9c 9%)} .c3{background:linear-gradient(90deg,#5a3215 0 9%,#a86a33 9%)} .c4{background:linear-gradient(90deg,#3a0f0f 0 9%,#8e2a2a 9%)} .c5{background:linear-gradient(90deg,#0f3a35 0 9%,#2a8e7f 9%)} .c6{background:linear-gradient(90deg,#3a3a0f 0 9%,#7f8e2a 9%)} .c7{background:linear-gradient(90deg,#1f2a3a 0 9%,#3f5f8e 9%)}
+.bonus .tt{font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;font-weight:800;color:var(--verde-med)}
+.bonus h3{font-size:1.05rem;color:var(--verde-esc);margin:2px 0 4px}
+.bonus p{font-size:.86rem;color:var(--cinza)}
+.bonus .pr{margin-top:6px;font-weight:800}
+.bonus .pr s{color:#B44;font-weight:600;margin-right:6px}
+.bonus .pr span{color:var(--verde-med)}
+
+/* ACORDEÃO */
+details{background:#fff;border:1px solid var(--linha);border-radius:10px;margin-top:10px;overflow:hidden}
+summary{list-style:none;cursor:pointer;padding:14px 46px 14px 16px;font-weight:800;color:var(--verde-esc);position:relative;font-size:.98rem}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:16px;top:9px;font-size:1.5rem;color:var(--verde-med)}
+details[open] summary{background:var(--claro)}
+details[open] summary:after{content:"–"}
+details ul{padding:10px 16px 16px 36px;color:var(--cinza);font-size:.95rem}
+details li{margin-top:4px}
+details p{padding:0 16px 16px;color:var(--cinza)}
+
+/* PREÇO */
+.ancora{background:#fff;border-radius:14px;border:1px solid var(--linha);padding:6px 18px}
+.ancora div{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px dashed var(--linha);font-size:.95rem}
+.ancora div:last-child{border:0}
+.ancora b{white-space:nowrap;color:#B44}
+.preco{margin-top:22px;background:#fff;border:3px solid var(--verde-med);border-radius:18px;padding:26px 18px;text-align:center;box-shadow:0 14px 30px rgba(30,86,49,.18)}
+.preco .de{color:var(--cinza)} .preco .de s{color:#B44;font-weight:700}
+.preco .v{font-size:3.4rem;font-weight:900;color:var(--verde);line-height:1.05;margin-top:4px}
+.preco .v small{font-size:1rem;font-weight:600;color:var(--cinza)}
+.preco .unico{font-size:.9rem;color:var(--cinza);margin-top:4px}
+
+/* GARANTIA */
+.gar{display:flex;gap:18px;align-items:center;background:#fff;border-radius:16px;border:1px solid var(--linha);padding:20px}
+.selo{flex:0 0 116px;height:116px;border-radius:50%;background:radial-gradient(circle,#FFD65C 0 58%,var(--amarelo-esc) 59% 66%,#fff 67% 70%,var(--verde) 71%);display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--verde-esc);font-weight:900;text-align:center}
+.selo b{font-size:2.2rem;line-height:.9}
+.selo span{font-size:.62rem;letter-spacing:.08em;text-transform:uppercase}
+.gar h3{color:var(--verde-esc);font-size:1.15rem;margin-bottom:6px}
+.gar p{font-size:.95rem;color:var(--cinza)}
+
+
+/* LOGO */
+.logo{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:18px}
+.logo svg{width:270px;max-width:80%;height:auto;filter:drop-shadow(0 2px 6px rgba(0,0,0,.25))}
+.logo .wm{text-align:left;line-height:1}
+.logo .wm b{display:block;font-family:var(--serif);font-size:1.5rem;letter-spacing:.06em;color:#fff}
+.logo .wm small{display:block;font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;color:var(--lima);margin-top:4px}
+/* PAGAMENTOS (faixa oficial) */
+.pay{display:block;width:100%;max-width:330px;height:34px;margin:14px auto 0;border-radius:8px;background:#1d1d1d url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyOTQgMjQiIHdpZHRoPSIyOTQiIGhlaWdodD0iMjQiPjxzdmcgeD0iNSIgeT0iMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjIwIiB2aWV3Qm94PSI1LjAgOC4wIDI3LjY1NiA4LjQ0NCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ieE1pZFlNaWQgbWVldCI+PHBhdGggZD0iTTI5LjU5NDQgMTAuMjE2N0gyOS4yNzc4QzI4Ljg1NTYgMTEuMjcyMiAyOC41Mzg5IDExLjggMjguMjIyMiAxMy4zODMzSDMwLjIyNzhDMjkuOTExMSAxMS44IDI5LjkxMTEgMTEuMDYxMSAyOS41OTQ0IDEwLjIxNjdWMTAuMjE2N1pNMzIuNjU1NiAxNi40NDQ0SDMwLjg2MTFDMzAuNzU1NiAxNi40NDQ0IDMwLjc1NTYgMTYuNDQ0NCAzMC42NSAxNi4zMzg5TDMwLjQzODkgMTUuMzg4OUwzMC4zMzMzIDE1LjE3NzhIMjcuOEMyNy42OTQ0IDE1LjE3NzggMjcuNTg4OSAxNS4xNzc4IDI3LjU4ODkgMTUuMzg4OUwyNy4yNzIyIDE2LjMzODlDMjcuMjcyMiAxNi40NDQ0IDI3LjE2NjcgMTYuNDQ0NCAyNy4xNjY3IDE2LjQ0NDRIMjQuOTVMMjUuMTYxMSAxNS45MTY3TDI4LjIyMjIgOC43Mzg4OUMyOC4yMjIyIDguMjExMTEgMjguNTM4OSA4IDI5LjA2NjcgOEgzMC42NUMzMC43NTU2IDggMzAuODYxMSA4IDMwLjg2MTEgOC4yMTExMUwzMi4zMzg5IDE1LjA3MjJDMzIuNDQ0NCAxNS40OTQ0IDMyLjU1IDE1LjgxMTEgMzIuNTUgMTYuMjMzM0MzMi42NTU2IDE2LjMzODkgMzIuNjU1NiAxNi4zMzg5IDMyLjY1NTYgMTYuNDQ0NFYxNi40NDQ0Wk0xOC41MTExIDE2LjEyNzhMMTguOTMzMyAxNC4yMjc4QzE5LjAzODkgMTQuMjI3OCAxOS4xNDQ0IDE0LjMzMzMgMTkuMTQ0NCAxNC4zMzMzQzE5Ljg4MzMgMTQuNjUgMjAuNjIyMiAxNC44NjExIDIxLjM2MTEgMTQuNzU1NkMyMS41NzIyIDE0Ljc1NTYgMjEuODg4OSAxNC42NSAyMi4xIDE0LjU0NDRDMjIuNjI3OCAxNC4zMzMzIDIyLjYyNzggMTMuODA1NiAyMi4yMDU2IDEzLjM4MzNDMjEuOTk0NCAxMy4xNzIyIDIxLjY3NzggMTMuMDY2NyAyMS4zNjExIDEyLjg1NTZDMjAuOTM4OSAxMi42NDQ0IDIwLjUxNjcgMTIuNDMzMyAyMC4yIDEyLjExNjdDMTguOTMzMyAxMS4wNjExIDE5LjM1NTYgOS41ODMzMyAyMC4wOTQ0IDguODQ0NDRDMjAuNzI3OCA4LjQyMjIyIDIxLjA0NDQgOCAyMS44ODg5IDhDMjMuMTU1NiA4IDI0LjUyNzggOCAyNS4xNjExIDguMjExMTFIMjUuMjY2N0MyNS4xNjExIDguODQ0NDQgMjUuMDU1NiA5LjM3MjIyIDI0Ljg0NDQgMTAuMDA1NkMyNC4zMTY3IDkuNzk0NDQgMjMuNzg4OSA5LjU4MzMzIDIzLjI2MTEgOS41ODMzM0MyMi45NDQ0IDkuNTgzMzMgMjIuNjI3OCA5LjU4MzMzIDIyLjMxMTEgOS42ODg4OUMyMi4xIDkuNjg4ODkgMjEuOTk0NCA5Ljc5NDQ0IDIxLjg4ODkgOS45QzIxLjY3NzggMTAuMTExMSAyMS42Nzc4IDEwLjQyNzggMjEuODg4OSAxMC42Mzg5TDIyLjQxNjcgMTEuMDYxMUMyMi44Mzg5IDExLjI3MjIgMjMuMjYxMSAxMS40ODMzIDIzLjU3NzggMTEuNjk0NEMyNC4xMDU2IDEyLjAxMTEgMjQuNjMzMyAxMi41Mzg5IDI0LjczODkgMTMuMTcyMkMyNC45NSAxNC4xMjIyIDI0LjYzMzMgMTQuOTY2NyAyMy43ODg5IDE1LjZDMjMuMjYxMSAxNi4wMjIyIDIzLjA1IDE2LjIzMzMgMjIuMzExMSAxNi4yMzMzQzIwLjgzMzMgMTYuMjMzMyAxOS42NzIyIDE2LjMzODkgMTguNzIyMiAxNi4wMjIyQzE4LjYxNjcgMTYuMjMzMyAxOC42MTY3IDE2LjIzMzMgMTguNTExMSAxNi4xMjc4VjE2LjEyNzhaTTE0LjgxNjcgMTYuNDQ0NEMxNC45MjIyIDE1LjcwNTYgMTQuOTIyMiAxNS43MDU2IDE1LjAyNzggMTUuMzg4OUMxNS41NTU2IDEzLjA2NjcgMTYuMDgzMyAxMC42Mzg5IDE2LjUwNTYgOC4zMTY2N0MxNi42MTExIDguMTA1NTYgMTYuNjExMSA4IDE2LjgyMjIgOEgxOC43MjIyQzE4LjUxMTEgOS4yNjY2NyAxOC4zIDEwLjIxNjcgMTcuOTgzMyAxMS4zNzc4QzE3LjY2NjcgMTIuOTYxMSAxNy4zNSAxNC41NDQ0IDE2LjkyNzggMTYuMTI3OEMxNi45Mjc4IDE2LjMzODkgMTYuODIyMiAxNi4zMzg5IDE2LjYxMTEgMTYuMzM4OUwxNC44MTY3IDE2LjQ0NDRaTTUgOC4yMTExMUM1IDguMTA1NTYgNS4yMTExMSA4IDUuMzE2NjcgOEg4LjkwNTU2QzkuNDMzMzMgOCA5Ljg1NTU2IDguMzE2NjcgOS45NjExMSA4Ljg0NDQ0TDEwLjkxMTEgMTMuNDg4OUMxMC45MTExIDEzLjU5NDQgMTAuOTExMSAxMy41OTQ0IDExLjAxNjcgMTMuN0MxMS4wMTY3IDEzLjU5NDQgMTEuMTIyMiAxMy41OTQ0IDExLjEyMjIgMTMuNTk0NEwxMy4zMzg5IDguMjExMTFDMTMuMjMzMyA4LjEwNTU2IDEzLjMzODkgOCAxMy40NDQ0IDhIMTUuNjYxMUMxNS42NjExIDguMTA1NTYgMTUuNjYxMSA4LjEwNTU2IDE1LjU1NTYgOC4yMTExMUwxMi4yODMzIDE1LjkxNjdDMTIuMTc3OCAxNi4xMjc4IDEyLjE3NzggMTYuMjMzMyAxMi4wNzIyIDE2LjMzODlDMTEuOTY2NyAxNi40NDQ0IDExLjc1NTYgMTYuMzM4OSAxMS41NDQ0IDE2LjMzODlIOS45NjExMUM5Ljg1NTU2IDE2LjMzODkgOS43NSAxNi4zMzg5IDkuNzUgMTYuMTI3OEw4LjA2MTExIDkuNTgzMzNDNy44NSA5LjM3MjIyIDcuNTMzMzMgOS4wNTU1NiA3LjExMTExIDguOTVDNi40Nzc3OCA4LjYzMzMzIDUuMzE2NjcgOC40MjIyMiA1LjEwNTU2IDguNDIyMjJMNSA4LjIxMTExWiIgZmlsbD0id2hpdGUiIC8+PC9zdmc+PHN2ZyB4PSI0NyIgeT0iMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjIwIiB2aWV3Qm94PSI3LjAgNC4wIDI0LjAgMTUuMjczIiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJ4TWlkWU1pZCBtZWV0Ij48cGF0aCBkPSJNMTQuNjM2NCAxOS4yNzI3QzE4Ljg1MzggMTkuMjcyNyAyMi4yNzI3IDE1Ljg1MzggMjIuMjcyNyAxMS42MzY0QzIyLjI3MjcgNy40MTg5MiAxOC44NTM4IDQgMTQuNjM2NCA0QzEwLjQxODkgNCA3IDcuNDE4OTIgNyAxMS42MzY0QzcgMTUuODUzOCAxMC40MTg5IDE5LjI3MjcgMTQuNjM2NCAxOS4yNzI3WiIgZmlsbD0iI0VCMDAxQiIgLz48cGF0aCBkPSJNMjMuMzYzNyAxOS4yNzI3QzI3LjU4MTEgMTkuMjcyNyAzMSAxNS44NTM4IDMxIDExLjYzNjRDMzEgNy40MTg5MiAyNy41ODExIDQgMjMuMzYzNyA0QzE5LjE0NjIgNCAxNS43MjczIDcuNDE4OTIgMTUuNzI3MyAxMS42MzY0QzE1LjcyNzMgMTUuODUzOCAxOS4xNDYyIDE5LjI3MjcgMjMuMzYzNyAxOS4yNzI3WiIgZmlsbD0iI0Y3OUUxQiIgLz48cGF0aCBkPSJNMjIuMjcyNyAxMS42MzYyQzIyLjI3MjcgOS4wMTc5NyAyMC45NjM3IDYuNzI3MDYgMTkgNS40MTc5N0MxNy4wMzY0IDYuODM2MTUgMTUuNzI3MyA5LjEyNzA2IDE1LjcyNzMgMTEuNjM2MkMxNS43MjczIDE0LjE0NTIgMTcuMDM2NCAxNi41NDUyIDE5IDE3Ljg1NDNDMjAuOTYzNyAxNi41NDUyIDIyLjI3MjcgMTQuMjU0MyAyMi4yNzI3IDExLjYzNjJaIiBmaWxsPSIjRkY1RjAwIiAvPjwvc3ZnPjxzdmcgeD0iODkiIHk9IjIiIHdpZHRoPSIzMiIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMS4yODkgMy40MTkgMzUuMDQ2IDE3LjAyNCIgcHJlc2VydmVBc3BlY3RSYXRpbz0ieE1pZFlNaWQgbWVldCI+PHBhdGggZD0iTTIuNjUyIDE4LjI2N2wtLjA1OS40NTlhLjM4LjM4IDAgMDAuMzgxLjQyNEgxNy44OGMuMjMyIDAgLjQxLS4xOTguMzgzLS40MjRsLS4wNjEtLjQ1OWEuNjU4LjY1OCAwIDAxLjU3OS0uNzIuNjQ2LjY0NiAwIDAxLjcxMi41NzlsLjA1Ny40NDVjLjExNi45OTgtLjQ0OCAxLjg3Mi0xLjQ1NiAxLjg3MkgyLjc2MWMtMS4wMDggMC0xLjU3My0uODc0LTEuNDU3LTEuODcybC4wNTgtLjQ0NWEuNjQ2LjY0NiAwIDAxLjcxMS0uNTc5LjY1Ny42NTcgMCAwMS41NzkuNzIiIGZpbGw9IiNkODFlMjUiIC8+PHBhdGggZD0iTTE4LjIyNSAxMC4xNTRjMCAuNjA4LS4yMTUuOTUyLS41NzEgMS4zNzRsLS4wMzYuMDQzLjA1LjAyOWMuNzA1LjQzIDEuMTk3IDEuMDc5IDEuMjM0IDEuOTkxLjA1NSAxLjM1OS0xLjA5NyAyLjQ4Mi0yLjQ2MyAyLjQ3OWgtMy42MDJhLjY0Mi42NDIgMCAwMS0uNjM0LS42NVY4LjQzNWMwLS4zNjEuMjgzLS42NTIuNjMyLS42NTJsMi45NzQuMDA5YzEuMjk3LjAwMiAyLjQxNi45NTUgMi40MTYgMi4zNjJtLTEuNzkzIDQuNjU5Yy43MjYgMCAxLjMwMy0uNTI4IDEuMjg4LTEuMjIzLS4wMTYtLjcxMi0uNjYzLTEuMTcyLTEuMzg1LTEuMTc0aC0xLjQ2YS41OTUuNTk1IDAgMDEtLjU4OC0uNjA1YzAtLjMzNy4yNjQtLjYwNi41ODgtLjYwNmguOTc0Yy42NTgtLjAyNiAxLjE2NS0uNDI0IDEuMTk2LTEuMDQ2LjAzMi0uNjY2LS41MzktMS4xNjUtMS4yMzgtMS4xNjVIMTMuNDRsLS4wMDggNS44MTloMyIgZmlsbD0iI0ZGRkZGRiIgLz48cGF0aCBkPSJNNi42MTYgMTMuNjc2bC4wMTYuMDQ5LjAxOC0uMDQ5Yy4xNjgtLjQ2LjM2OS0uOTY5LjU4My0xLjUyNS4yMi0uNTg0LjQzOS0xLjE0My42NTgtMS42NzUuMjIxLS41NDEuNDMxLTEuMDI0LjYzMS0xLjQ0NC4yLS40MjkuMzY2LS43MjQuNDkzLS44ODZhLjk3Ljk3IDAgMDEuNzgxLS4zNTRoLjE0OWMuMTk5IDAgLjM1NC4wNTMuNDcuMTUuMTA3LjA5My4xNzEuMi4xODguMzIzbC45MzEgNy4yMTlhLjU5My41OTMgMCAwMS0uMTU5LjQzN2MtLjEwNS4xLS4yNTYuMTQ5LS40NTMuMTQ5LS4xOTggMC0uMzUzLS4wNDctLjQ2OS0uMTM4YS41MDYuNTA2IDAgMDEtLjIxOC0uMzYxYy0uMDMtLjI0LS4wNi0uNTA3LS4wODktLjgtLjA0LS4yOTItLjE4Ni0xLjU1Mi0uMjI2LTEuODY4LS4wMzgtLjMyNy0uMzAxLTIuMzY4LS4zODktMy4xMDlsLS4wMDgtLjA2Mi0uMjk5LjYyNWMtLjEwMS4yMTUtLjIxLjQ3NC0uMzMxLjc3Ni0uMTE5LjMtLjI0MS42MTgtLjM2Ljk1NC0uMTMuMzI1LS43MDcgMS45NzItLjcwNyAxLjk3Mi0uMDUyLjE1LS4xNTQuNDUxLS4yNDUuNzI3YTEyLjQ4IDEyLjQ4IDAgMDEtLjIwMi41NzIuODIuODIgMCAwMS0uNzQ0LjQ1NS44MTMuODEzIDAgMDEtLjc0Ni0uNDU1IDEwLjMyIDEwLjMyIDAgMDEtLjIwMi0uNTcyYy0uMDkzLS4yNzYtLjE5My0uNTc3LS4yNDgtLjcyNyAwIDAtLjU3Ny0xLjY0Ny0uNzA0LTEuOTcyYTI5LjI0NyAyOS4yNDcgMCAwMC0uMzYzLS45NTRjLS4xMi0uMzAyLS4yMjktLjU2MS0uMzI4LS43NzZsLS4zLS42MjUtLjAwNy4wNjJjLS4wOS43NDEtLjM1IDIuNzgyLS4zOSAzLjEwOS0uMDQxLjMxNi0uMTg2IDEuNTc2LS4yMjYgMS44NjgtLjAzLjI5My0uMDYuNTYtLjA5My44YS41MDIuNTAyIDAgMDEtLjIxNS4zNjFjLS4xMTYuMDkxLS4yNzMuMTM4LS40Ny4xMzgtLjE5NyAwLS4zNDUtLjA0OS0uNDUxLS4xNDktLjEwNi0uMTA2LS4xNTktLjI1Mi0uMTYtLjQzN2wuOTMxLTcuMjE5YS41MjkuNTI5IDAgMDEuMTg5LS4zMjMuNzAzLjcwMyAwIDAxLjQ2Ny0uMTVoLjE1MWMuMzI1IDAgLjU4NS4xMTkuNzgxLjM1NC4xMjguMTYyLjI5Mi40NTcuNDkyLjg4Ni4yMDIuNDIuNDEuOTAzLjYzMiAxLjQ0NC4yMTkuNTMyLjQzOSAxLjA5MS42NTkgMS42NzUuMjE0LjU1Ni40MTUgMS4wNjUuNTgyIDEuNTI1IiBmaWxsPSIjRkZGRkZGIiAvPjxwYXRoIGQ9Ik00Ljc5IDMuNDE5aDExLjMyMmMxLjA2NiAwIDEuNTk3LjggMS43MjIgMS44NTZsLjA0Ny4zMzlhLjY2Mi42NjIgMCAwMS0uNTgzLjcyNS42NTIuNjUyIDAgMDEtLjcxNS0uNTg3bC0uMDQ2LS4zMjNjLS4wNDctLjQwMS0uMjE3LS43MTEtLjYyNS0uNzExSDQuOTg5Yy0uNDA3IDAtLjU3Ny4zMS0uNjI1LjcxMWwtLjA0My4zMjNhLjY1My42NTMgMCAxMS0xLjMwMS0uMTM4bC4wNDctLjMzOWMuMTI2LTEuMDU2LjY1Ni0xLjg1NiAxLjcyMy0xLjg1NiIgZmlsbD0iI2Q4MWUyNSIgLz48cGF0aCBkPSJNMjUuMTU0IDExLjAyN2MtLjA3OS4zMDItLjE1OS42MjUtLjI0NC45NjktLjA4NS4zNDMtLjE3LjY3LS4yNTMuOTg0LS4wODIuMzEzLS4xNjEuNTg4LS4yMzYuODI1YTMuMDAyIDMuMDAyIDAgMDEtLjE4NS40ODZjLS4wODkuMTU0LS4yNDMuMjMyLS40NjQuMjMyLS4wNjEgMC0uMTQxLS4wMTMtLjI0MS0uMDM5LS4wOTgtLjAyNS0uMTgtLjA5Ni0uMjQ4LS4yMWEzLjAwNSAzLjAwNSAwIDAxLS4xODUtLjUxMSAyNC41MyAyNC41MyAwIDAxLS4yMzUtLjg3M2MtLjA4NC0uMzMtLjE2NS0uNjc5LS4yNDktMS4wNDdhNzkuOTI4IDc5LjkyOCAwIDAxLS4yMjMtMS4wMjZjLS4wNjYtLjMxNi0uMTIxLS41ODctLjE2Ni0uODA4YTEzLjQyMiAxMy40MjIgMCAwMS0uMDc0LS40Yy0uMDA0LS4wMjgtLjAwNy0uMDQ3LS4wMDctLjA1OHYtLjAzM2MwLS4wOTMuMDMzLS4xNjkuMTA2LS4yMjhhLjQyLjQyIDAgMDEuMjY0LS4wODZjLjEgMCAuMTc5LjAyMi4yNDEuMDY0LjA2LjAzOS4xMDUuMTEzLjEzMi4yMTggMCAuMDEuMDE2LjA5MS4wNDUuMjM5LjAzMi4xNDguMDcuMzM4LjExNi41NjguMDQ4LjIzMi4xMDEuNDkuMTU4Ljc3Ni4wNTguMjg1LjExNy41NzYuMTgyLjg2OS4wNjMuMjkzLjEyOC41NzYuMTkxLjg1My4wNjMuMjc1LjEyLjUxMi4xNzYuNzA4YTM2LjUyNyAzNi41MjcgMCAwMC4zODEtMS4zOGMuMDY2LS4yNTYuMTMtLjUxLjE5LS43NjdsLjE3LS43MTJjLjA1My0uMjIxLjA5OC0uNDE1LjEzNi0uNTg2LjAzOS0uMTcxLjA2OS0uMjk3LjA5MS0uMzc5YS40Ni40NiAwIDAxLjE1Ny0uMjQ4Yy4wNzktLjA2LjE3LS4wOS4yODEtLjA5YS40Ni40NiAwIDAxLjI5OS4wOTUuNDM3LjQzNyAwIDAxLjE0OC4yNDNjLjA2Mi4yNjguMTI3LjU3LjE5OS45MDNhNTkuNTE0IDU5LjUxNCAwIDAwLjQ2MyAyLjAxMWMuMDg0LjMyNy4xNjMuNjE3LjI0Ljg2OS4wNTUtLjE5Ny4xMTUtLjQzNC4xNzgtLjcwOGwuMTk0LS44NWMuMDY3LS4yODkuMTI5LS41NzguMTktLjg2NWwuMTY3LS43NzFhMTA2LjQ4NiAxMDYuNDg2IDAgMDAuMTY0LS43NzhjLjAyNy0uMTA1LjA3Mi0uMTc5LjEzMi0uMjE4YS40MTguNDE4IDAgMDEuMjQtLjA2NGMuMTA0IDAgLjE5My4wMy4yNjQuMDg2YS4yOC4yOCAwIDAxLjEwOS4yMjh2LjAzM2E2LjI1MyA2LjI1MyAwIDAxLS4wODguNDU4IDEwOC4wOTUgMTA4LjA5NSAwIDAxLS4zOTIgMS44MjkgNDkuNjEgNDkuNjEgMCAwMS0uMjQ0IDEuMDQyYy0uMDguMzMtLjE1Ni42MjEtLjIzMi44NzJhMi44OTggMi44OTggMCAwMS0uMTg1LjUwNi40MzkuNDM5IDAgMDEtLjI1Mi4yMTguOTIuOTIgMCAwMS0uMjQ1LjA0Ny42NjMuNjYzIDAgMDEtLjA5OS0uMDEuNzQ4Ljc0OCAwIDAxLS4xNDEtLjAzMy41MTYuNTE2IDAgMDEtLjE0OC0uMDc4LjM2Mi4zNjIgMCAwMS0uMTE3LS4xNDQgMy44MjYgMy44MjYgMCAwMS0uMTc4LS41MiAzNy41NCAzNy41NCAwIDAxLS40NTgtMS43NzZjLS4wNzctLjMzMi0uMTUtLjY0NS0uMjE1LS45MzUiIGZpbGw9IiNGRkZGRkYiIC8+PHBhdGggZD0iTTMxLjMxNSAxMi4yNzlhNDAgNDAgMCAwMC0uMzMtLjk4NCAxNy40OSAxNy40OSAwIDAwLS40MTEtMS4wNjVsLS4wNTItLjE0MmEuNjkyLjY5MiAwIDAwLS4wNTMuMTM2IDE2LjU2NyAxNi41NjcgMCAwMC0uNDA4IDEuMDcxYy0uMS4yOTktLjIwOS42MjctLjMyNS45ODR6bS0xLjgzNS43MThhMjQuNTIgMjQuNTIgMCAwMC0uMjIuNzMyIDUuOTMyIDUuOTMyIDAgMDEtLjE3OC41NTNjLS4wNi4xNi0uMTgxLjI0MS0uMzYzLjI0MS0uMTI3IDAtLjIxOS0uMDMyLS4yNzgtLjA5NmEuMzQ3LjM0NyAwIDAxLS4wODYtLjI0My4zNi4zNiAwIDAxLjAxNi0uMTA5Yy4wMTEtLjAzMS4wNDUtLjE0NC4xMDUtLjMzNy4wNTctLjE5MS4xMzItLjQzMS4yMjYtLjcxNy4wOTMtLjI4Ni4xOTctLjU5OS4zMS0uOTM5YTM0LjI2IDM0LjI2IDAgMDEuNzA3LTEuOTQxYy4xMTUtLjI4OS4yMjQtLjUyMi4zMjItLjY5NmEuMzgyLjM4MiAwIDAxLjE3OC0uMTkyLjc4NS43ODUgMCAwMS4zMDMtLjA0OWMuMTIzIDAgLjIyNS4wMjEuMzA5LjA1OWEuMzI0LjMyNCAwIDAxLjE3OC4xOThjLjA3OC4xNjQuMTcxLjM4Ni4yNzkuNjYyLjEwNi4yNzguMjIuNTc4LjMzOC44OTkuMTE4LjMyMi4yMzUuNjUxLjM1Mi45ODUuMTE1LjMzNi4yMjMuNjQ4LjMxOC45MzdsLjI0OC43MzhjLjA2OC4yMDMuMTEzLjMzNS4xMjguMzkzLjAxLjAzNS4wMTcuMDcxLjAxNy4xMDlhLjMyLjMyIDAgMDEtLjA5OS4yNDNjLS4wNjcuMDY0LS4xNjMuMDk2LS4yODkuMDk2LS4wOTYgMC0uMTY0LS4wMjItLjIxMy0uMDY0YS40MDQuNDA0IDAgMDEtLjExLS4xNzcgMTEuNTUgMTEuNTUgMCAwMS0uMTk2LS41NTNjLS4wNzMtLjIyNS0uMTUzLS40NjgtLjIzNS0uNzMySDI5LjQ4IiBmaWxsPSIjRkZGRkZGIiAvPjxwYXRoIGQ9Ik0zNC4xMiAxMi40NDNhLjY1NC42NTQgMCAwMS0uMDc5LS4wOTEgNS40NTYgNS40NTYgMCAwMS0uMzMtLjUxNCA5LjczNiA5LjczNiAwIDAxLS4yNzUtLjQ5N2MtLjA5LS4xNzctLjE3Ny0uMzU2LS4yNjItLjUzNGExMi40NTggMTIuNDU4IDAgMDEtLjIzMS0uNDk2Yy0uMDcxLS4xNTUtLjEzLS4yODktLjE3OC0uNGExLjY3MSAxLjY3MSAwIDAxLS4xMTItLjI5OC40MjguNDI4IDAgMDEtLjAwNS0uMDYyYzAtLjA5OS4wMzQtLjE4Mi4xMDMtLjI0NmEuMzk1LjM5NSAwIDAxLjI4Ni0uMTAxYy4xMSAwIC4xODcuMDI4LjIzNS4wODMuMDQ3LjA1Ni4wODIuMTEuMTAzLjE2NS4wMS4wMjkuMDM4LjA4OC4wNzkuMTgxbC4xNTIuMzQ2Yy4wNjEuMTM4LjEzLjI4OS4yMDcuNDUzLjA3OS4xNjYuMTU2LjMyOC4yMzcuNDg4LjA3OS4xNTkuMTU4LjMxMS4yMzIuNDU4LjA3My4xNDQuMTQ1LjI2NC4yMS4zNTlhNi4xNCA2LjE0IDAgMDAuMzQtLjYwM2MuMTItLjI0Mi4yMzYtLjQ4LjM0Ny0uNzE2LjExLS4yMzguMjA0LS40NDcuMjg2LS42MjcuMDc5LS4xODIuMTI3LS4yOTUuMTQ0LS4zMzlhLjY2Ni42NjYgMCAwMS4xMDMtLjE2NWMuMDQ2LS4wNTUuMTI2LS4wODMuMjM1LS4wODMuMTIyIDAgLjIxNi4wMzQuMjg3LjEwMWEuMzI3LjMyNyAwIDAxLjEwMS4yNDZjMCAuMDI2IDAgLjA0OC0uMDAyLjA2Mi0uMDAzLjAxNC0uMDExLjAzNS0uMDIuMDYybC0uMDk2LjIzOWEyNC42NTggMjQuNjU4IDAgMDEtLjQwNS45MDNjLS4wODcuMTc4LS4xNzQuMzU1LS4yNjUuNTMxLS4wOTEuMTc1LS4xODIuMzQ0LS4yNzQuNTAzLS4wOS4xNTgtLjE3NS4yOTUtLjI1Mi40MDRhMS4yMzcgMS4yMzcgMCAwMS0uMTU2LjE4OHYxLjcwN2MwIC4xMS0uMDM1LjE5OS0uMTA1LjI3YS4zNy4zNyAwIDAxLS4yNjguMTAzLjM3LjM3IDAgMDEtLjI2OC0uMTAzLjM2Ni4zNjYgMCAwMS0uMTA0LS4yN3YtMS43MDciIGZpbGw9IiNGRkZGRkYiIC8+PC9zdmc+PHN2ZyB4PSIxMzEiIHk9IjIiIHdpZHRoPSIzMiIgaGVpZ2h0PSIyMCIgdmlld0JveD0iMTEuNjQyIDMuNjQ5IDE0LjMwMiAxNi45MTYiIHByZXNlcnZlQXNwZWN0UmF0aW89InhNaWRZTWlkIG1lZXQiPjxwYXRoIGQ9Ik0xOC43MiAxNy4yNjZoNS44NTljMS4zMzcgMCAxLjM1LTEuNDIxIDEuMjE0LTIuMTIyLS4wNzUtLjQ3Mi0uODc2LS40NjUtLjk2NSAwdi41NDdjMCAuMjUtLjIwNC40NTQtLjQ1NS40NTVIMTMuMTQ0YS40NTguNDU4IDAgMDEtLjQ1Ni0uNDU1di0uNTQ3Yy0uMDg4LS40NjUtLjg5LS40NzItLjk2MyAwLS4xMzcuNzAxLS4xMjQgMi4xMjIgMS4yMTQgMi4xMjJoNS43ODF6TTE0LjU4IDMuNjQ5aDkuMDMyYy42MzQgMCAxLjE1My41NSAxLjE1MyAxLjIyMXYuNTg0YS41Ni41NiAwIDAxLTEuMTE0LjAwNnYtLjMxOGEuMzcyLjM3MiAwIDAwLS4zNzItLjM3MWgtOS4wNWEuMzcyLjM3MiAwIDAwLS4zNzIuMzcxdi4zMTJjMCAuODIxLTEuMDY1LjgxNS0xLjA2NS4wMTh2LS42MDFjLjAwMy0uNjcxLjUyMi0xLjIyMiAxLjE1Ni0xLjIyMnoiIGZpbGw9IiMzZDczYjkiIGZpbGwtcnVsZT0iZXZlbm9kZCIgLz48cGF0aCBkPSJNMjQuNTM4IDEwLjM1N2ExLjc4OCAxLjc4OCAwIDAxMS4wNTcgMS42YzAgLjk4NC0uODU4IDEuNzg4LTEuOTA3IDEuNzg4aC0yLjk0M2EuNDg4LjQ4OCAwIDAxLS41LS40NjRWNy42OGEuNDkzLjQ5MyAwIDAxLjQ5Mi0uNDloMi40NWMxLjQ0LS4wMDQgMi4zNDMgMS41NTMgMS42MjYgMi44MDFhMS44NTUgMS44NTUgMCAwMS0uMjc1LjM2Nm0tMi4xOTUtLjQ1NGguOTMzdi0uMDExYS44OS44OSAwIDAwLjc1NC0uODc4Ljg5Ljg5IDAgMDAtLjg4OC0uODg4aC0xLjg4MXY0LjY0NmgyLjM4NGEuOTIuOTIgMCAxMDAtMS44MzVoLTEuMzAyYS41MTcuNTE3IDAgMDEwLTEuMDMyIiBmaWxsPSIjRkZGRkZGIiBmaWxsLXJ1bGU9ImV2ZW5vZGQiIC8+PHBhdGggZD0iTTE0Ljk1MyAxOC45ODZjMC0uMTIzLjEzLS4xOTkuMjM2LS4xMzcuMDUuMDI4LjA4LjA4LjA4LjEzN3YuODUxYS43MS43MSAwIDAxLS43MDguNzA5LjcxLjcxIDAgMDEtLjcwOC0uNzA4di0uODUxYS4xNTkuMTU5IDAgMDEuMjI2LS4xNTYuMTU1LjE1NSAwIDAxLjA4OC4xNTZ2Ljg1MWEuMzk3LjM5NyAwIDAwLjM5NS4zOTMuMzk1LjM5NSAwIDAwLjM5NC0uMzk0ek0xNi40NDcgMjAuMjNhLjE1OS4xNTkgMCAwMTAgLjMxN2gtLjQ0YS41OTEuNTkxIDAgMDEtLjU5MS0uNTkydi0uOTY5YzAtLjEyMi4xMy0uMTk3LjIzNS0uMTM2LjA1LjAyNy4wOC4wOC4wOC4xMzZ2Ljk2OGMwIC4xNTIuMTI0LjI3Ny4yNzcuMjc3aC40Mzl6TTE5Ljc3OCAxMy4xODdhLjU5LjU5IDAgMTEtMS4xNzMuMTIzbC0uNDg2LTQuNDUtMS43MTEgNC4zNTN2LjA1M2EuNTguNTggMCAwMS0uMTQ4LjE2OGwtLjAwOS4wMDdhLjQ4Ny40ODcgMCAwMS0uMTAyLjA3M2wtLjAxMS4wMDUtLjAxLjAwN0gxNi4wN2EuNjA4LjYwOCAwIDAxLS4xNzQuMDMyaC0uMDQyYS41OTMuNTkzIDAgMDEtLjE5My0uMDRoLS4wNWwtLjAxLS4wMDYtLjAwOS0uMDA1aC0uMDA1YS41MzguNTM4IDAgMDEtLjA5My0uMDYybC0uMDItLjAxNy0uMDE0LS4wMTUtLjAzNi0uMDA5LS4wMTctLjAyYS42Ni42NiAwIDAxLS4wNjMtLjA5M3YtLjAwNmwtLjAwNS0uMDA4LS4wMDYtLjAxdi0uMDQ0TDEzLjU5MSA4Ljg2bC0uNDg0IDQuNDVhLjU5LjU5IDAgMTEtMS4xNzQtLjEyM2wuNTcyLTUuMjQ4YS45OC45OCAwIDAxLjg0NC0uODYyaC4wM2MuMDUxLS4wMDMuMS0uMDAzLjE1IDBhLjk3Ljk3IDAgMDEuODY1LjYxN2wxLjQ2MiAzLjY5NiAxLjQ1OS0zLjcwOGEuOTcuOTcgMCAwMS44NjYtLjYxNy45MzkuOTM5IDAgMDEuMTUgMGguMDNhLjk3OC45NzggMCAwMS44NDQuODY2ek0xMy43OTIgMjAuMzcxYS4xNTcuMTU3IDAgMDEtLjIwOS4xNzYuMTYuMTYgMCAwMS0uMTA1LS4xMzlsLS4xMzQtMS4xMzYtLjQ4MiAxLjExNWEuMTU4LjE1OCAwIDAxLS4yMDcuMDgzLjE1Mi4xNTIgMCAwMS0uMDgyLS4wODNsLS40ODItMS4xMTUtLjEzNiAxLjEzNmEuMTU3LjE1NyAwIDExLS4zMTItLjAzN2wuMTU4LTEuMzE5YS4yNTcuMjU3IDAgMDEuMTM5LS4xOTZsLjAzMS0uMDE1aC4wMTJhLjI3My4yNzMgMCAwMS4yOTguMDk3bC4wMTkuMDI5Yy4wMDIuMDA3LjAwNS4wMTIuMDA5LjAxOWwuNDA5Ljk0Ny40MDgtLjk1NmEuMjU3LjI1NyAwIDAxLjE4NS0uMTQ5Ljc5My43OTMgMCAwMS4wNDgtLjAwN2guMDQ4YS4yNjUuMjY1IDAgMDEuMTk2LjEyNi4xNTQuMTU0IDAgMDEuMDIxLjA0NS4xNi4xNiAwIDAxLjAxLjAzMXYuMDJ6TTE3LjEzNSAyMC4zODlhLjE1OC4xNTggMCAwMS0uMzE3IDB2LTEuMjQ2aC0uNDQ5YS4xNTguMTU4IDAgMDEtLjEzNi0uMjM3LjE1NC4xNTQgMCAwMS4xMzYtLjA3OWgxLjIxNGMuMTIxIDAgLjE5Ny4xMzIuMTM3LjIzN2EuMTYzLjE2MyAwIDAxLS4xMzcuMDc5aC0uNDQ4ek0xOC4xMTkgMjAuMzg5YS4xNTcuMTU3IDAgMDEtLjIzNi4xMzYuMTU0LjE1NCAwIDAxLS4wOC0uMTM2di0xLjQwM2MwLS4xMjMuMTMxLS4xOTkuMjM3LS4xMzdhLjE2LjE2IDAgMDEuMDc5LjEzN3pNMjEuMzUyIDIwLjM3MWEuMTU4LjE1OCAwIDAxLS4yMjcuMTUzLjE2NC4xNjQgMCAwMS0uMDg2LS4xMTVsLS4wNTYtLjQ0NmgtLjU0MmEuMTU5LjE1OSAwIDAxLS4xNTUtLjIyNi4xNTcuMTU3IDAgMDEuMTU1LS4wODloLjUwN2wtLjAxNC0uMTE2di0uMDEyYy0uMDA0LS4wMjYtLjAxMi0uMDUzLS4wMTktLjA4MWEuMzgzLjM4MyAwIDAwLS4wMzMtLjA4MS4zNTYuMzU2IDAgMDAtLjMxOC0uMjEzLjMwNy4zMDcgMCAwMC0uMTUuMDM1LjQ0My40NDMgMCAwMC0uMjIuMzUybC0uMDk5Ljg3N2EuMTU2LjE1NiAwIDAxLS4yNDkuMTA5LjE1NC4xNTQgMCAwMS0uMDYzLS4xNDJsLjA5OS0uODc4YS43NTQuNzU0IDAgMDEuMzg5LS41OTguNjY4LjY2OCAwIDAxLjI5My0uMDcuNjY3LjY2NyAwIDAxLjYuMzg5LjgyMi44MjIgMCAwMS4wODEuMjYyLjAzMy4wMzMgMCAwMTAgLjAxNHpNMjEuODM0IDIwLjM4OWEuMTU4LjE1OCAwIDExLS4zMTQgMHYtMS4zYS4xMzEuMTMxIDAgMDEwLS4wMjguMTUyLjE1MiAwIDAxLjAxMi0uMDUxbC4wMTItLjAyOGEuMjMuMjMgMCAwMS4xMjQtLjEwM2wuMDIyLS4wMDVIMjEuNzQ4YS4yMTkuMjE5IDAgMDEuMTY2LjA4NmwuODM3IDEuMDd2LTEuMDQ0YS4xNTcuMTU3IDAgMTEuMzE1IDB2MS4zYS4yMjIuMjIyIDAgMDEtLjExNS4xOTNjLS4wMDYuMDA1LS4wMTMuMDA3LS4wMTkuMDFsLS4wMTMuMDA2YS4yMjguMjI4IDAgMDEtLjE3LS4wMDlsLS4wMTktLjAxMWEuMTU3LjE1NyAwIDAxLS4wMzItLjAyNGMtLjAwNy0uMDA2LS4wMTMtLjAxNC0uMDIxLS4wMmwtLjAwNC0uMDA3LS44MzktMS4wNzV6TTI0LjI5OCAyMC4yM2EuMTU5LjE1OSAwIDAxMCAuMzE3aC0uNDY0YS42MjIuNjIyIDAgMDEtLjYyMi0uNjIxdi0uNDc1YS42MjUuNjI1IDAgMDEuNjIyLS42MjJoLjQ2NGMuMTIyIDAgLjE5OC4xMzIuMTM3LjIzOGEuMTYzLjE2MyAwIDAxLS4xMzcuMDc4aC0uNDY0YS4zMDguMzA4IDAgMDAtLjIxOC4wOTMuMjk4LjI5OCAwIDAwLS4wOTMuMjE2di40NzRjMCAuMTcuMTM4LjMwOC4zMDguMzA4aC40NjV6TTI1LjIxMSAxOS4xNDJhLjQzMi40MzIgMCAwMC0uMjk5LjExOC4zOTQuMzk0IDAgMDAtLjEyMS4yOHYuMjk0YS4zOS4zOSAwIDAwLjEyLjI3OS40MzQuNDM0IDAgMDAuMjk5LjExOC40MzIuNDMyIDAgMDAuMjk5LS4xMTguMzg5LjM4OSAwIDAwLjEyMi0uMjc5di0uMjk0YS4zOTQuMzk0IDAgMDAtLjEyMi0uMjguNDM3LjQzNyAwIDAwLS4yOTktLjExOG0wLS4zMTVhLjc0Mi43NDIgMCAwMS41MTcuMjA2LjcwMS43MDEgMCAwMS4yMTcuNTA2di4yOTRhLjY5Ni42OTYgMCAwMS0uMjE3LjUwNS43NDMuNzQzIDAgMDEtLjUxNy4yMDcuNzQuNzQgMCAwMS0uNTE2LS4yMDcuNzAyLjcwMiAwIDAxLS4yMTgtLjUwNXYtLjI5NGEuNzA2LjcwNiAwIDAxLjIxOC0uNTA2Ljc0Ljc0IDAgMDEuNTE2LS4yMDZ6TTE4LjU2NSAxOS4xNDN2MS4wODdoLjYxYS4xOTcuMTk3IDAgMDAuMTQ1LS4zMzJsLS4wMDYtLjAwNmEuMTk5LjE5OSAwIDAwLS4xMzktLjA1OWgtLjIxYS4xNTguMTU4IDAgMDEtLjEzNy0uMjM2LjE1Ny4xNTcgMCAwMS4xMzctLjA3OGguMDcxYS4yLjIgMCAwMC4xMTktLjA1Ny4xODUuMTg1IDAgMDAtLjEzLS4zMThoLS40NnptLS4zMTUuNTM0di0uNjg2YzAtLjAyMS4wMDMtLjA0Mi4wMTItLjA2MWEuMTcyLjE3MiAwIDAxLjAzNy0uMDU1LjE1NC4xNTQgMCAwMS4xMDMtLjA0NWguNjE4Yy4yNzggMCAuNTAzLjIyNi41MDMuNTAyYS41MDYuNTA2IDAgMDEtLjA3Ny4yNjhjLjAzMy4wMi4wNjQuMDQzLjA5My4wN2wuMDA5LjAxMmEuNTEuNTEgMCAwMS4xNDIuMzUzLjUxNS41MTUgMCAwMS0uNTEzLjUxMmgtLjc3YS4xNTcuMTU3IDAgMDEtLjE1Ny0uMTU4eiIgZmlsbD0iI0ZGRkZGRiIgLz48L3N2Zz48c3ZnIHg9IjE3MyIgeT0iMiIgd2lkdGg9IjMyIiBoZWlnaHQ9IjIwIiB2aWV3Qm94PSIyMC45ODMgMjkuMjUgMTIzLjE1MiA1MC41NTkiIHByZXNlcnZlQXNwZWN0UmF0aW89InhNaWRZTWlkIG1lZXQiPjxnPjxnPjxwYXRoIGZpbGw9IiNGRkZGRkYiIGQ9Ik00My41MDggMzUuNzdjMS40MDQtMS43NTUgMi4zNTYtNC4xMTIgMi4xMDUtNi41Mi0yLjA1NC4xMDItNC41NiAxLjM1NS02LjAxMiAzLjExMi0xLjMwMyAxLjUwNC0yLjQ1NiAzLjk1OS0yLjE1NiA2LjI2NiAyLjMwNi4yIDQuNjEtMS4xNTIgNi4wNjMtMi44NTgiIC8+PHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTQ1LjU4NyAzOS4wNzljLTMuMzUtLjItNi4xOTYgMS45LTcuNzk1IDEuOS0xLjYgMC00LjA0OS0xLjgtNi42OTgtMS43NTEtMy40NDcuMDUtNi42NDUgMi04LjM5NSA1LjEtMy41OTggNi4yLS45NSAxNS40IDIuNTUgMjAuNDUgMS42OTkgMi41IDMuNzQ3IDUuMjUgNi40NDUgNS4xNTEgMi41NS0uMSAzLjU0OS0xLjY1IDYuNjQ3LTEuNjUgMy4wOTcgMCAzLjk5NyAxLjY1IDYuNjk2IDEuNiAyLjc5OC0uMDUgNC41NDgtMi41IDYuMjQ3LTUgMS45NS0yLjg1IDIuNzQ3LTUuNiAyLjc5Ny01Ljc1LS4wNS0uMDUtNS4zOTYtMi4xMDEtNS40NDYtOC4yNTEtLjA1LTUuMTUgNC4xOTgtNy42IDQuMzk4LTcuNzUxLTIuMzk5LTMuNTQ4LTYuMTQ3LTMuOTQ4LTcuNDQ3LTQuMDQ4IiAvPjwvZz48Zz48cGF0aCBmaWxsPSIjRkZGRkZGIiBkPSJNNzguOTczIDMyLjExYzcuMjc4IDAgMTIuMzQ3IDUuMDE3IDEyLjM0NyAxMi4zMjEgMCA3LjMzLTUuMTczIDEyLjM3My0xMi41MjkgMTIuMzczaC04LjA1OFY2OS42MmgtNS44MjJWMzIuMTFoMTQuMDYyem0tOC4yNCAxOS44MDdoNi42OGM1LjA3IDAgNy45NTQtMi43MjkgNy45NTQtNy40NiAwLTQuNzMtMi44ODUtNy40MzQtNy45MjgtNy40MzRoLTYuNzA2djE0Ljg5NHoiIC8+PHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTkyLjc2NCA2MS44NDdjMC00LjgwOSAzLjY2NS03LjU2NCAxMC40MjMtNy45OGw3LjI1Mi0uNDQydi0yLjA4YzAtMy4wNC0yLjAwMS00LjcwNC01LjU2Mi00LjcwNC0yLjkzOCAwLTUuMDcgMS41MDctNS41MSAzLjgyaC01LjI1MmMuMTU3LTQuODYgNC43MzEtOC4zOTUgMTAuOTE4LTguMzk1IDYuNjU0IDAgMTAuOTk1IDMuNDgzIDEwLjk5NSA4Ljg5djE4LjY2M2gtNS4zOHYtNC40OTdoLS4xM2MtMS41MzQgMi45MzctNC45MTQgNC43ODItOC41NzkgNC43ODItNS40MDYgMC05LjE3NS0zLjIyMi05LjE3NS04LjA1N3ptMTcuNjc1LTIuNDE3di0yLjEwNmwtNi40NzIuNDE2Yy0zLjY0LjIzNC01LjUzNiAxLjU4NS01LjUzNiAzLjk1IDAgMi4yODggMS45NzUgMy43NyA1LjA2OCAzLjc3IDMuOTUgMCA2Ljk0LTIuNTIyIDYuOTQtNi4wM3oiIC8+PHBhdGggZmlsbD0iI0ZGRkZGRiIgZD0iTTEyMC45NzUgNzkuNjUydi00LjQ5NmMuMzY0LjA1MSAxLjI0Ny4xMDMgMS43MTUuMTAzIDIuNTczIDAgNC4wMjktMS4wOSA0LjkxMy0zLjg5OWwuNTItMS42NjMtOS44NTItMjcuMjkzaDYuMDgybDYuODYzIDIyLjE0NmguMTNsNi44NjItMjIuMTQ2aDUuOTI3bC0xMC4yMTYgMjguNjdjLTIuMzQgNi41NzctNS4wMTcgOC43MzUtMTAuNjgzIDguNzM1LS40NDIgMC0xLjg3Mi0uMDUyLTIuMjYxLS4xNTd6IiAvPjwvZz48L2c+PC9zdmc+PHN2ZyB4PSIyMTUiIHk9IjIiIHdpZHRoPSIzMiIgaGVpZ2h0PSIyMCIgdmlld0JveD0iNS4wOSA2LjY0MyAyNy40ODYgMTAuOTE3IiBwcmVzZXJ2ZUFzcGVjdFJhdGlvPSJ4TWlkWU1pZCBtZWV0Ij48cGF0aCBkPSJNMTguMDkzIDExLjk3NnYzLjJoLTEuMDE4di03LjloMi42OTFhMi40NDcgMi40NDcgMCAwIDEgMS43NDcuNjkyIDIuMjggMi4yOCAwIDAgMSAuMTEgMy4yMjRsLS4xMS4xMTZjLS40Ny40NDctMS4wOTguNjktMS43NDcuNjc0bC0xLjY3My0uMDA2em0wLTMuNzMydjIuNzg4aDEuNjk4Yy4zNzcuMDEyLjc0MS0uMTM1IDEuMDA1LS40MDRhMS4zOTEgMS4zOTEgMCAwIDAtMS4wMDUtMi4zNTRsLTEuNjk4LS4wM3ptNi40ODQgMS4zNDhjLjY1LS4wMyAxLjI4Ni4xODggMS43NzguNjEzLjQ0NS40My42ODIgMS4wMy42NSAxLjY0OXYzLjMzNGgtLjk2OXYtLjc2NmgtLjA0OWExLjkzIDEuOTMgMCAwIDEtMS42NzMuOTMxIDIuMTcgMi4xNyAwIDAgMS0xLjQ5Ni0uNTMzIDEuNjY3IDEuNjY3IDAgMCAxLS42MTMtMS4zMjQgMS42MDYgMS42MDYgMCAwIDEgLjYxMy0xLjMzNiAyLjc0NiAyLjc0NiAwIDAgMSAxLjY5OC0uNTE1Yy41MTctLjAyIDEuMDMuMDkzIDEuNDkuMzMxdi0uMjA4YTEuMTM0IDEuMTM0IDAgMCAwLS40MTctLjkwMSAxLjQxNiAxLjQxNiAwIDAgMC0uOTgtLjM2OCAxLjU0NSAxLjU0NSAwIDAgMC0xLjMxOS43MTdsLS44OTUtLjU2NGEyLjQ4OCAyLjQ4OCAwIDAgMSAyLjE4Mi0xLjA2ek0yMy4yOSAxMy41MmEuNzkuNzkgMCAwIDAgLjMzNy42NjJjLjIyMy4xNzYuNS4yNjkuNzg1LjI2My40MjktLjAwMS44NC0uMTcgMS4xNDYtLjQ3Mi4zMDUtLjI4Ni40NzgtLjY4NS40NzgtMS4xMDNhMi4wNDcgMi4wNDcgMCAwIDAtMS4zMjQtLjM3NCAxLjcxNiAxLjcxNiAwIDAgMC0xLjAzLjI5NC44ODMuODgzIDAgMCAwLS4zOTIuNzN6bTkuMjg2LTMuNzVsLTMuMzkgNy43OWgtMS4wNDhsMS4yODEtMi43MjgtMi4yMjQtNS4wNjJoMS4xMDNsMS42MTIgMy44ODUgMS41NjktMy44ODVoMS4wOTd6IiBmaWxsPSIjRkZGRkZGIiAvPjxwYXRoIGQ9Ik0xMy45ODYgMTEuMjg0YzAtLjMwOC0uMDI0LS42MTYtLjA3My0uOTJoLTQuMjl2MS43NDdoMi40NTFhMi4wOTYgMi4wOTYgMCAwIDEtLjkgMS4zNzN2MS4xMzRoMS40NjRhNC40MzMgNC40MzMgMCAwIDAgMS4zNDgtMy4zMzR6IiBmaWxsPSIjNDI4NUY0IiAvPjxwYXRoIGQ9Ik05LjYyOSAxNS43MjFhNC4zNTIgNC4zNTIgMCAwIDAgMy4wMS0xLjA5N2wtMS40NjYtMS4xNGEyLjc1MiAyLjc1MiAwIDAgMS00LjA5NC0xLjQ0SDUuNTc3djEuMTdhNC41MyA0LjUzIDAgMCAwIDQuMDUyIDIuNTA3eiIgZmlsbD0iIzM0QTg1MyIgLz48cGF0aCBkPSJNNy4wNzkgMTIuMDVhMi43MDkgMi43MDkgMCAwIDEgMC0xLjczNXYtMS4xN0g1LjU3N2E0LjUwNSA0LjUwNSAwIDAgMCAwIDQuMDc1bDEuNTAyLTEuMTd6IiBmaWxsPSIjRkJCQzA0IiAvPjxwYXRoIGQ9Ik05LjYyOSA4LjQ0YTIuNDUyIDIuNDUyIDAgMCAxIDEuNzQuNjhsMS4zLTEuMjkzYTQuMzcgNC4zNyAwIDAgMC0zLjA2NS0xLjE4MyA0LjUzIDQuNTMgMCAwIDAtNC4wMjcgMi41bDEuNTAyIDEuMTcxYTIuNzE1IDIuNzE1IDAgMCAxIDIuNTUtMS44NzV6IiBmaWxsPSIjRUE0MzM1IiAvPjwvc3ZnPjxzdmcgeD0iMjU3IiB5PSIyIiB3aWR0aD0iMzIiIGhlaWdodD0iMjAiIHZpZXdCb3g9IjQuNzU0IDkuMCAyOC41MDkgNy4wNSIgcHJlc2VydmVBc3BlY3RSYXRpbz0ieE1pZFlNaWQgbWVldCI+PHBhdGggZD0iTTMwLjYyIDE0Ljc1NWMtLjY2MiAwLTEuMTc5LS41NTQtMS4xNzktMS4yMjYgMC0uNjczLjUxNy0xLjIyNiAxLjE4LTEuMjI2LjY2MyAwIDEuMTguNTUzIDEuMTggMS4yMjYgMCAuNjcyLS41MTcgMS4yMjYtMS4xOCAxLjIyNnptLS4zMyAxLjI5NWMuNTY1IDAgMS4yODYtLjIxNyAxLjY4Ni0xLjA2OGwuMDQuMDJjLS4xNzYuNDY1LS4xNzYuNzQyLS4xNzYuODF2LjExaDEuNDIzdi00Ljc4NkgzMS44NHYuMTA5YzAgLjA2OSAwIC4zNDYuMTc1LjgxbC0uMDM5LjAyYy0uNC0uODUtMS4xMjEtMS4wNjgtMS42ODctMS4wNjgtMS4zNTUgMC0yLjMxIDEuMDg4LTIuMzEgMi41MjIgMCAxLjQzMy45NTUgMi41MjEgMi4zMSAyLjUyMXptLTQuNzg4LTUuMDQzYy0uNjQzIDAtMS4xNS4yMjgtMS41NiAxLjA2OGwtLjAzOS0uMDJjLjE3NS0uNDY0LjE3NS0uNzQxLjE3NS0uODF2LS4xMWgtMS40MjN2NC43ODdoMS40NjJWMTMuNGMwLS42NjIuMzgtMS4wNzguOTk1LTEuMDc4LjYxNCAwIC45MTcuMzU2LjkxNyAxLjA2OHYyLjUzMmgxLjQ2MnYtMy4wNDZjMC0xLjA4OC0uODM4LTEuODY5LTEuOTg5LTEuODY5em0tNC45NjMgMS4wNjhsLS4wMzktLjAyYy4xNzYtLjQ2NC4xNzYtLjc0MS4xNzYtLjgxdi0uMTFoLTEuNDI0djQuNzg3aDEuNDYzbC4wMS0yLjMwNGMwLS42NzMuMzUtMS4wNzguOTI2LTEuMDc4LjE1NiAwIC4yODIuMDIuNDI5LjA2di0xLjQ2NGMtLjY0NC0uMTM5LTEuMjIuMTA5LTEuNTQuOTR6bS00LjY1IDIuNjhjLS42NjQgMC0xLjE4LS41NTQtMS4xOC0xLjIyNiAwLS42NzMuNTE2LTEuMjI2IDEuMTgtMS4yMjYuNjYyIDAgMS4xNzkuNTUzIDEuMTc5IDEuMjI2IDAgLjY3Mi0uNTE3IDEuMjI2LTEuMTggMS4yMjZ6bS0uMzMyIDEuMjk1Yy41NjUgMCAxLjI4Ny0uMjE3IDEuNjg3LTEuMDY4bC4wMzguMDJjLS4xNzUuNDY1LS4xNzUuNzQyLS4xNzUuODF2LjExaDEuNDI0di00Ljc4NmgtMS40MjR2LjEwOWMwIC4wNjkgMCAuMzQ2LjE3NS44MWwtLjAzOC4wMmMtLjQtLjg1LTEuMTIyLTEuMDY4LTEuNjg3LTEuMDY4LTEuMzU2IDAtMi4zMTEgMS4wODgtMi4zMTEgMi41MjIgMCAxLjQzMy45NTUgMi41MjEgMi4zMSAyLjUyMXptLTQuMzQ5LS4xMjhoMS40NjNWOWgtMS40NjN2Ni45MjJ6TTEwLjEzNiA5SDguNjQ0YzAgMS4yMzYtLjc1MSAyLjM0My0xLjg5MiAzLjEzNGwtLjQ0OC4zMTdWOWgtMS41NXY2LjkyMmgxLjU1VjEyLjQ5bDIuNTY0IDMuNDNoMS44OTJMOC4yOTMgMTIuNjRjMS4xMjEtLjgyIDEuODUyLTIuMDk2IDEuODQzLTMuNjM5eiIgZmlsbD0iI0ZGRkZGRiIgLz48L3N2Zz48L3N2Zz4K") center/90% auto no-repeat}
+.garimg{flex:none;width:180px;max-width:60%;height:auto;aspect-ratio:640/589}
+@media(max-width:600px){.gar{flex-direction:column;text-align:center}}
+
+
+/* CARTÕES EMPILHADOS (3 chaves) */
+.pilha{position:relative}
+.chave{position:sticky;top:calc(64px + var(--i)*16px);margin-bottom:24px;text-align:center;padding:26px 22px 28px;border-radius:14px;
+  background:radial-gradient(ellipse at 50% 0%,#FBF4E2 0%,#F1E3C4 60%,#E4CFA3 100%);color:#3E2A10;
+  border:2px solid #B08433;outline:1px solid rgba(176,132,51,.5);outline-offset:-10px;box-shadow:0 -12px 30px rgba(0,0,0,.45)}
+.chv-num{display:inline-block;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:800;color:#7a5a24;border-bottom:1px solid #B08433;padding-bottom:4px}
+.chv-key{width:250px;max-width:82%;height:auto;margin:14px auto 6px;display:block;filter:drop-shadow(0 6px 6px rgba(62,42,16,.35))}
+.chave h3{font-family:var(--serif);font-size:1.7rem;color:#1E5631;margin:2px 0 0}
+.chv-sep{color:#B08433;font-size:1.2rem;margin:2px 0 6px}
+.chave p{color:#5b4422;font-size:1.02rem;max-width:420px;margin:0 auto}
+/* APARECER AO ROLAR */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s ease}
+.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+
+
+/* ANTES x AGORA */
+.vs{display:grid;gap:14px}
+.vs-col{border-radius:16px;padding:18px 18px 8px}
+.vs-col.antes{background:rgba(255,255,255,.06);border:1px dashed rgba(255,255,255,.25)}
+.vs-col.agora{background:#fff;color:var(--txt);box-shadow:0 14px 30px rgba(0,0,0,.3);border:3px solid var(--amarelo)}
+.vs-tit{font-family:var(--serif);font-weight:700;font-size:1.3rem;margin-bottom:8px}
+.antes .vs-tit{color:#CFE3CF}
+.agora .vs-tit{color:var(--verde-esc)}
+.vs ul{list-style:none}
+.vs li{padding:9px 0 9px 30px;position:relative;border-top:1px solid rgba(0,0,0,.06);font-size:.98rem}
+.antes li{color:#BFD3BF;border-top-color:rgba(255,255,255,.08)}
+.antes li:before{content:"✕";position:absolute;left:4px;color:#E57373;font-weight:800}
+.agora li:before{content:"✓";position:absolute;left:4px;color:var(--verde-med);font-weight:900}
+@media(min-width:720px){.vs{grid-template-columns:1fr 1fr}}
+
+.saber-img{width:100%;height:auto;border-radius:16px;margin:0 0 18px;box-shadow:0 14px 30px rgba(0,0,0,.35);display:block}
+/* CENTRAR TEXTO */
+.wrap p,.intro p,.intro .destaque{text-align:center}
+.intro .destaque{border-left:0;border-top:4px solid var(--verde-med)}
+.card .c{text-align:center}
+.bonus{flex-direction:column;text-align:center}
+.bonus .capa{flex:0 0 auto;width:110px}
+.vs li{padding:10px 6px;text-align:center}
+.vs li:before{position:static;margin-right:6px}
+.check li{padding-left:0;text-align:center}
+.check li:before{position:static;display:inline-block;vertical-align:middle;margin-right:8px}
+.gar{flex-direction:column;text-align:center}
+details p,details ul{text-align:left}
+footer{background:var(--verde-esc);color:#BFD3BF;font-size:.8rem;text-align:center;padding:28px 0;line-height:1.55}
+
+@media(min-width:720px){
+  .hero h1{font-size:3rem}
+  .quem{grid-template-columns:repeat(4,1fr)}
+  .prat{grid-template-columns:repeat(3,1fr)}
+  .bens{grid-template-columns:repeat(3,1fr)}
+}
+
+/* v7: capas reais, chave da foto, prateleiras em coluna */
+.mock{background:none;padding:0;overflow:hidden;border-radius:6px;width:min(340px,84%)}
+.mock img{width:100%;height:100%;object-fit:cover;display:block}
+.capa-img{width:230px;max-width:72%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;box-shadow:0 14px 26px rgba(0,0,0,.28);display:block;margin:4px auto 6px}
+.prat,.prat[class]{grid-template-columns:1fr !important;gap:22px;max-width:680px;margin:0 auto}
+.card .img{aspect-ratio:3/2}
+.card .img img{image-rendering:auto}
+.card b{font-size:1.35rem}
+.card .c p{font-size:1.02rem}
+.card .c{padding:16px 18px 20px}
+
+/* ===== v8 ===== */
+/* Botões: pílula âmbar com brilho laranja ao tocar */
+.btn{border-radius:999px;max-width:330px;padding:15px 22px;font-size:.95rem;font-weight:800;letter-spacing:.03em;color:#2a1600;
+  background:linear-gradient(90deg,#FFCF5A 0%,#FFAE2E 55%,#FF8A0A 100%);
+  box-shadow:0 8px 18px rgba(255,138,10,.28),inset 0 1px 0 rgba(255,255,255,.55);border:1px solid rgba(201,110,0,.35);
+  transition:transform .15s ease,box-shadow .25s ease,filter .25s ease}
+.btn:hover,.btn:focus-visible,.btn.tap{box-shadow:0 0 0 5px rgba(255,150,40,.14),0 0 26px rgba(255,140,20,.45),0 8px 18px rgba(255,138,10,.28),inset 0 1px 0 rgba(255,255,255,.55);filter:brightness(1.04);outline:0}
+.btn:active{transform:scale(.98);box-shadow:0 0 0 6px rgba(255,150,40,.18),0 0 30px rgba(255,140,20,.5)}
+.btn-mega{max-width:420px;border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;align-items:center;gap:3px}
+.btn-mega span{font-size:1.08rem;font-weight:900}
+.btn-mega small{font-size:.74rem;font-weight:600;text-transform:none;letter-spacing:0;opacity:.85}
+
+/* Livros (capas em mockup) */
+.livro{position:relative;width:200px;max-width:64%;margin:6px auto 22px;perspective:900px}
+.livro.grande{width:290px;max-width:78%;margin-top:30px}
+.lv{position:relative;transform:rotateY(-12deg) rotateZ(.4deg);transform-origin:40% 50%;border-radius:3px 8px 8px 3px;
+  box-shadow:-2px 0 0 #3b220f,14px 16px 26px rgba(0,0,0,.42),4px 4px 8px rgba(0,0,0,.25)}
+.lv img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:3px 8px 8px 3px}
+.lv:after{content:"";position:absolute;top:1.8%;bottom:1.8%;right:-9px;width:10px;border-radius:0 4px 4px 0;
+  background:repeating-linear-gradient(180deg,#F6EDD5 0 2px,#E2D2AC 2px 3px);box-shadow:inset 3px 0 4px rgba(0,0,0,.25),2px 2px 4px rgba(0,0,0,.2)}
+.lv:before{content:"";position:absolute;top:3.4%;bottom:-1.2%;right:-13px;left:6px;border-radius:3px 9px 9px 3px;background:#2b1a0c;z-index:-1}
+.lomb{position:absolute;left:0;top:0;bottom:0;width:9%;border-radius:3px 0 0 3px;
+  background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(255,255,255,.22) 35%,rgba(0,0,0,.35) 70%,rgba(0,0,0,.1))}
+.lomb:after{content:"";position:absolute;right:0;top:0;bottom:0;width:1px;background:rgba(255,255,255,.25)}
+.brilho{position:absolute;inset:0;border-radius:3px 8px 8px 3px;pointer-events:none;
+  background:linear-gradient(115deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,0) 32%,rgba(255,255,255,0) 70%,rgba(0,0,0,.18) 100%)}
+.cant{position:absolute;right:0;width:22px;height:22px;background:linear-gradient(135deg,#F3D58A,#B9872E 60%,#7d5617)}
+.ct{top:0;clip-path:polygon(0 0,100% 0,100% 100%);border-top-right-radius:8px}
+.cb{bottom:0;clip-path:polygon(100% 0,100% 100%,0 100%);border-bottom-right-radius:8px}
+.marc{position:absolute;left:68%;bottom:-16px;width:11px;height:30px;background:linear-gradient(90deg,#7a1f1a,#a8322a,#7a1f1a);
+  clip-path:polygon(0 0,100% 0,100% 100%,50% 78%,0 100%);transform:rotate(3deg);z-index:-1}
+.bonus .livro{margin-bottom:24px}
+
+/* Acordeão das prateleiras (verde claro) */
+.acc{display:flex;flex-direction:column;gap:14px;text-align:left}
+.ac{border-radius:16px;overflow:hidden;background:#fff;border:1px solid #D4E7C9;box-shadow:0 8px 22px rgba(30,86,49,.10)}
+.ac>summary{list-style:none;cursor:pointer;position:relative;display:block;padding:18px 66px 18px 20px;
+  background:linear-gradient(120deg,#E6F4DD 0%,#CFE9C0 100%);color:#103A20;overflow:hidden}
+.ac>summary::-webkit-details-marker{display:none}
+.ac>summary:before{content:"";position:absolute;left:-30px;top:-40px;width:110px;height:110px;background:rgba(255,255,255,.35);transform:rotate(35deg)}
+.ac-tag{position:relative;display:inline-block;background:rgba(255,255,255,.75);color:#2E7D46;font-size:.66rem;font-weight:800;letter-spacing:.06em;padding:3px 10px;border-radius:999px;margin-bottom:6px}
+.ac>summary b{position:relative;display:block;font-size:1.02rem;font-weight:800;text-transform:uppercase;letter-spacing:.02em;line-height:1.25}
+.ac>summary small{position:relative;display:block;font-size:.78rem;color:#3E6B4A;font-weight:600;margin-top:2px}
+.ac-tg{position:absolute;right:18px;top:50%;width:36px;height:36px;margin-top:-18px;border-radius:50%;background:#fff;box-shadow:0 3px 10px rgba(30,86,49,.18)}
+.ac-tg:after{content:"";position:absolute;left:50%;top:50%;border:6px solid transparent;border-top:7px solid #2E7D46;transform:translate(-50%,-25%);transition:transform .3s}
+.ac[open] .ac-tg:after{transform:translate(-50%,-75%) rotate(180deg)}
+.ac-body{animation:abre .35s ease}
+
+/* v8: neutralizar estilo antigo dentro do acordeão */
+.acc details{margin-top:0}
+.ac>summary:after,.ac[open]>summary:after{content:none}
+.ac[open]>summary{background:linear-gradient(120deg,#E6F4DD 0%,#CFE9C0 100%)}
+.rc{margin:0;overflow:visible}
+.rc summary{background:transparent}
+.rc[open] summary{background:transparent}
+.rc summary:before{content:none!important}
+.rc summary:after{content:"▾";font-size:13px;line-height:20px;text-align:center;color:#2E7D46;top:50%;right:12px}
+.rc[open] summary:after{content:"▴"}
+.ac-serve ul{padding:0 0 0 4px;color:#3a4a3e}
+@keyframes abre{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+.ac-serve{background:linear-gradient(180deg,#F6FBF2,#FFFFFF);padding:16px 22px 14px;border-bottom:1px solid #E3EFDB}
+.ac-st{color:#2E7D46;font-weight:800;font-size:.9rem;margin-bottom:6px}
+.ac-serve ul{list-style:none;padding-left:8px}
+.ac-serve li{position:relative;padding:3px 0 3px 22px;font-size:.9rem;color:#3a4a3e;text-align:left}
+.ac-serve li:before{content:"✓";position:absolute;left:0;color:#E8743B;font-weight:900}
+.ac-recs{padding:14px 16px 16px;display:flex;flex-direction:column;gap:8px}
+.rc{background:#F6F9F4;border:1px solid #DFEADA;border-radius:12px}
+.rc summary{list-style:none;cursor:pointer;position:relative;padding:12px 44px 12px 14px;font-size:.86rem;font-weight:700;color:#24382a}
+.rc summary::-webkit-details-marker{display:none}
+.rc summary:after{content:"";position:absolute;right:12px;top:50%;width:20px;height:20px;margin-top:-10px;border-radius:50%;background:#E3F1DA}
+.rc summary:before{content:"";position:absolute;right:18px;top:50%;margin-top:-2px;border:4px solid transparent;border-top:5px solid #2E7D46;z-index:1;transition:transform .25s}
+.rc[open] summary:before{transform:translateY(-3px) rotate(180deg)}
+.rc p{padding:0 14px 12px;font-size:.84rem;color:#5C6B60;text-align:left}
+.ac-mais{text-align:center;font-size:.82rem;font-weight:700;color:#2E7D46;padding-top:4px}
+
+/* Oferta: pacote + preço principal */
+.pac{background:#fff;border-radius:18px;padding:26px 16px 18px;box-shadow:0 10px 30px rgba(16,58,32,.10);border:1px solid #EFE6D6;text-align:center}
+.pac-t{color:#D9692A;font-size:1.7rem;margin-bottom:6px}
+.pac-s{color:#E8743B;font-weight:700;font-size:.86rem}
+.pac-pill{display:inline-block;margin:12px 0 16px;background:linear-gradient(90deg,#E53935,#C62828);color:#fff;font-size:.7rem;font-weight:800;letter-spacing:.06em;padding:8px 16px;border-radius:999px;box-shadow:0 6px 14px rgba(198,40,40,.3)}
+.pac-l{list-style:none;display:flex;flex-direction:column;gap:10px;text-align:left}
+.pac-l li{display:flex;align-items:center;gap:12px;background:#FFF8F0;border-left:4px solid #FF9A2E;border-radius:10px;padding:12px 12px}
+.pac-l em{flex:none;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,#FFB547,#FF8A0A);color:#fff;font-style:normal;font-weight:800;font-size:.85rem;display:flex;align-items:center;justify-content:center}
+.pac-l span{flex:1;line-height:1.25}
+.pac-l b{display:block;font-size:.9rem;color:#1d1d1d}
+.pac-l small{font-size:.74rem;color:#8a6a4a}
+.pac-l s{flex:none;color:#C62828;font-weight:700;font-size:.85rem}
+.pac-tot{margin-top:14px;font-size:.88rem;color:#5C6B60}
+.pac-tot s{color:#C62828;font-weight:800}
+.pc{margin-top:18px;border-radius:18px;padding:26px 18px 24px;text-align:center;color:#1d1d1d;
+  background:linear-gradient(135deg,#FF8A0A 0%,#FFA53A 55%,#FFC163 100%);box-shadow:0 14px 30px rgba(255,138,10,.28)}
+.pc-pill{display:inline-block;background:rgba(255,255,255,.35);font-size:.72rem;font-weight:800;letter-spacing:.05em;padding:8px 16px;border-radius:999px}
+.pc-u{margin-top:12px;font-size:.86rem}
+.pc-v{font-family:var(--sans);font-weight:900;font-size:3rem;line-height:1.05;letter-spacing:-.02em;color:#1a1208}
+.pc-d{font-size:.9rem;font-weight:600}
+.pc-de{margin-top:10px;font-size:.8rem;opacity:.85}
+.inc{margin-top:16px;border:1.5px dashed #E0A23A;background:#FFFCEB;border-radius:14px;padding:14px 16px;text-align:left}
+.inc-t{color:#C06A12;font-size:.72rem;font-weight:800;letter-spacing:.05em}
+.inc b{display:block;margin:4px 0 6px;font-size:1rem}
+.inc ul{list-style:none}
+.inc li{font-size:.84rem;color:#4a4a4a;padding:1px 0 1px 18px;position:relative}
+.inc li:before{content:"✓";position:absolute;left:0;color:#2E7D46;font-weight:900}
+.selos{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 14px;margin-top:14px;font-size:.78rem;color:#5C6B60;font-weight:600}
+#oferta .pay{margin-top:14px}
+
+/* v9: Saber antigo no estilo do bloco de preço, em verde */
+.sab{background:var(--claro)}
+.sab-livro{display:block;width:100%;max-width:640px;height:auto;margin:6px auto 22px;filter:drop-shadow(0 18px 24px rgba(16,58,32,.25))}
+.sab-g{border-radius:18px;padding:24px 18px 22px;text-align:center;color:#fff;
+  background:linear-gradient(135deg,#123D22 0%,#1E5631 45%,#2E7D46 100%);box-shadow:0 14px 30px rgba(16,58,32,.30);position:relative;overflow:hidden}
+.sab-g:before{content:"";position:absolute;right:-40px;top:-40px;width:150px;height:150px;border-radius:50%;background:rgba(255,255,255,.07)}
+.sab-pill{position:relative;display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.25);font-size:.72rem;font-weight:800;letter-spacing:.06em;padding:8px 16px;border-radius:999px;color:#F5C542}
+.sab-u{position:relative;margin-top:12px;font-size:.88rem;color:#DCEBD7}
+.sab-v{position:relative;font-weight:900;font-size:2.8rem;line-height:1.05;letter-spacing:-.02em;color:#fff}
+.sab-d{position:relative;font-size:.95rem;font-weight:600;color:#fff;max-width:340px;margin:4px auto 0}
+.sab-f{position:relative;margin-top:10px;font-size:.8rem;color:#BFD8BF}
+.sab-box{margin-top:16px;border-radius:14px;padding:16px 18px;text-align:left}
+.sab-box .sab-t{font-size:.74rem;font-weight:800;letter-spacing:.05em}
+.sab-box b{display:block;margin:4px 0 8px;font-size:1.02rem;color:#1d1d1d}
+.sab-box ul{list-style:none}
+.sab-box li{position:relative;padding:5px 0 5px 24px;font-size:.92rem;line-height:1.45;color:#2b2b2b;text-align:left}
+.sab-box li+li{border-top:1px solid rgba(0,0,0,.06)}
+.antes{background:#FFF6F4;border:1.5px dashed #E0A097}
+.antes .sab-t{color:#B3261E}
+.antes li:before{content:"✕";position:absolute;left:2px;top:5px;color:#C62828;font-weight:900}
+.agora{background:#F3FAEE;border:1.5px dashed #8CC27A}
+.agora .sab-t{color:#2E7D46}
+.agora li:before{content:"✓";position:absolute;left:2px;top:5px;color:#2E7D46;font-weight:900}
+.btn-ic{position:relative;padding-left:52px;padding-right:22px}
+.btn-ic i{position:absolute;left:20px;top:50%;transform:translateY(-50%);font-style:normal;font-size:1.3rem}
+
+/* v10 */
+.topo{line-height:1.35;padding:9px 12px}.topo span{font-size:.92em;opacity:.95}
+.pq{background:#FFF7F0}
+.pq .quem{grid-template-columns:1fr}
+.pq .quem>div{text-align:left;display:grid;grid-template-columns:44px 1fr;column-gap:12px;align-items:start;border-left:4px solid #E8743B;background:#fff}
+.pq .quem .ic{grid-row:span 2;font-size:1.7rem;margin:0}
+.pq .quem b{font-size:1rem;line-height:1.3;text-align:left}
+.pq .quem p{text-align:left;margin-top:3px}
+.graf{display:block;width:100%;max-width:640px;height:auto;margin:6px auto 18px;border-radius:14px;box-shadow:0 16px 32px rgba(0,0,0,.25)}
+.mapa{background:#F3EBDD}
+.ex{background:#fff;border:1.5px dashed #C9A24B;border-radius:14px;padding:14px 16px;font-size:.95rem;text-align:left}
+.ex b{color:#1E5631}
+.dentro{background:#1F160D;color:#fff}
+.dentro h2{color:#fff}.dentro h2 em{color:#F5C542}.dentro .sub2{color:#E9DCC0}
+.ac-trad{font-size:.88rem;color:#3a4a3e;margin:0 0 8px;text-align:left;font-weight:600}
+
+/* v11 hero */
+.hero{background:linear-gradient(180deg,rgba(14,52,30,.74) 0%,rgba(16,58,32,.66) 40%,rgba(12,44,24,.88) 100%),url(img/hero-fundo.webp) center/cover no-repeat;padding:22px 0 34px}
+.hero .logo{margin-bottom:8px}
+.hero .logo svg{width:170px;max-width:52%}
+.hero .kick{font-size:.7rem;margin-bottom:6px}
+.hero h1{font-size:2.3rem;line-height:1.08;text-shadow:0 2px 10px rgba(0,0,0,.35)}
+.hero h1 .badge{font-size:.85rem;padding:5px 12px;margin-top:8px}
+.hero p.lead{font-size:.95rem;line-height:1.5;margin-top:10px;color:#EAF3EA;text-shadow:0 1px 6px rgba(0,0,0,.4)}
+.hero .avatar{display:block;width:100%;max-width:620px;height:auto;margin:16px auto 0;border-radius:14px;border:2px solid rgba(245,197,66,.55);box-shadow:0 16px 34px rgba(0,0,0,.45)}
+.hero .feats{margin-top:12px;gap:8px}
+.hero .feats div{font-size:.8rem;padding:8px 10px;background:rgba(0,0,0,.22);border-color:rgba(255,255,255,.18)}
+.hero .stats{margin-top:14px}
+
+/* v12 carrossel + prática */
+.car{position:relative;width:100%;max-width:420px;margin:18px auto 0;border-radius:16px;overflow:hidden;border:2px solid rgba(245,197,66,.6);box-shadow:0 18px 40px rgba(0,0,0,.45);background:#0e2c19;touch-action:pan-y}
+.car-t{display:flex;transition:transform .5s ease}
+.car-s{flex:0 0 100%}.car-s img{display:block;width:100%;aspect-ratio:827/1170;object-fit:cover}
+.car-d{position:absolute;left:0;right:0;bottom:10px;display:flex;justify-content:center;gap:6px}
+.car-d button{width:8px;height:8px;border-radius:8px;border:0;padding:0;background:rgba(255,255,255,.55);transition:width .3s;cursor:pointer}
+.car-d button.on{width:24px;background:#F5C542}
+.car-h{font-size:.82rem;color:rgba(255,255,255,.75);margin:8px 0 0;text-align:center}
+.hero p.lead{font-size:1.12rem;font-weight:600;color:#fff;margin:14px auto 0;max-width:560px;text-align:center;line-height:1.45}
+.pratica{background:#f3f8ef;padding:46px 0 34px;overflow:hidden}
+.pratica h2{text-align:center}.pratica .sub2{text-align:center}
+.pr-strip{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:18px 9vw 10px;scrollbar-width:none;-webkit-mask:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%);mask:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%)}
+.pr-strip::-webkit-scrollbar{display:none}
+.pr-strip img{flex:0 0 auto;width:min(72vw,300px);aspect-ratio:4/5;object-fit:cover;border-radius:16px;scroll-snap-align:center;box-shadow:0 12px 28px rgba(0,0,0,.18)}
+.pr-h{text-align:center;font-size:.85rem;color:#5b6b5e;margin:8px 0 0}
+</style>
+</head>
+<body>
+
+<!-- BARRA FIXA -->
+<div class="topo">🔥 OFERTA DE LANÇAMENTO: <b>69% DE DESCONTO</b><br><span>Garanta já os seus <b>7 BÓNUS GRATUITOS!</b></span></div>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="wrap">
+    <div class="logo"><svg viewBox="0 0 300 140" width="280" height="131" role="img" aria-label="Farmácia Milenar"><ellipse cx="61.1" cy="80.2" rx="4.5" ry="8.4" transform="rotate(285 61.1 80.2)" fill="#1E5631"/><ellipse cx="70.3" cy="58.0" rx="5.6" ry="10.3" transform="rotate(300 70.3 58.0)" fill="#2E7D46"/><ellipse cx="84.9" cy="38.9" rx="6.5" ry="11.9" transform="rotate(315 84.9 38.9)" fill="#3F9A4A"/><ellipse cx="104.0" cy="24.3" rx="7.2" ry="13.3" transform="rotate(330 104.0 24.3)" fill="#5DB043"/><ellipse cx="126.2" cy="15.1" rx="7.6" ry="14.1" transform="rotate(345 126.2 15.1)" fill="#8BC34A"/><ellipse cx="150.0" cy="12.0" rx="7.8" ry="14.4" transform="rotate(360 150.0 12.0)" fill="#A8C83C"/><ellipse cx="173.8" cy="15.1" rx="7.6" ry="14.1" transform="rotate(375 173.8 15.1)" fill="#C9C63A"/><ellipse cx="196.0" cy="24.3" rx="7.2" ry="13.3" transform="rotate(390 196.0 24.3)" fill="#E8B935"/><ellipse cx="215.1" cy="38.9" rx="6.5" ry="11.9" transform="rotate(405 215.1 38.9)" fill="#F5A623"/><ellipse cx="229.7" cy="58.0" rx="5.6" ry="10.3" transform="rotate(420 229.7 58.0)" fill="#EE8A2E"/><ellipse cx="238.9" cy="80.2" rx="4.6" ry="8.4" transform="rotate(435 238.9 80.2)" fill="#E8743B"/>
+<text x="150" y="98" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="700" font-size="40" fill="#ffffff" letter-spacing="1">FARMÁCIA</text>
+<text x="152" y="126" text-anchor="middle" font-family="Plus Jakarta Sans, Arial, sans-serif" font-weight="800" font-size="18" fill="#F5C542" letter-spacing="10">MILENAR</text></svg></div>
+    <span class="kick">O receituário que nunca chegou às farmácias</span>
+    <h1>Os remédios caseiros que as avós guardavam<br><span style="color:var(--amarelo);white-space:nowrap">a sete chaves</span><br><span class="badge">PRONTOS PARA ESTE INVERNO</span></h1>
+
+    <div class="car" id="car"><div class="car-t"><div class="car-s"><img src="img/car-c1.webp" alt="Capa da Farmácia Milenar" loading="eager" fetchpriority="high"></div><div class="car-s"><img src="img/car-c2.webp" alt="As 3 Chaves da Botica" loading="lazy" decoding="async"></div><div class="car-s"><img src="img/car-c3.webp" alt="Receita: Xarope de Cebola, Mel e Tomilho" loading="lazy" decoding="async"></div><div class="car-s"><img src="img/car-c4.webp" alt="Receita: Cataplasma de Couve" loading="lazy" decoding="async"></div><div class="car-s"><img src="img/car-c5.webp" alt="Receita: Barbas de Milho da Avó" loading="lazy" decoding="async"></div><div class="car-s"><img src="img/car-c6.webp" alt="E muito mais" loading="lazy" decoding="async"></div></div><div class="car-d"><button aria-label="Página 1" class=on></button><button aria-label="Página 2"></button><button aria-label="Página 3"></button><button aria-label="Página 4"></button><button aria-label="Página 5"></button><button aria-label="Página 6"></button></div></div>
+    <p class="car-h">Arraste para o lado e veja o ebook por dentro.</p>
+    <p class="lead">Não é mais uma lista de chás. São 120 receitas de botica com as combinações, as doses e os segredos de preparação.</p>
+
+<div class="feats">
+      <div>🌿 <span><b>120</b> receitas de botica</span></div>
+      <div>🗝️ <span>As <b>3 Chaves da Botica</b> em cada receita</span></div>
+      <div>🥄 Medidas de casa e passo a passo</div>
+      <div>📱 Acesso imediato e para sempre</div>
+    </div>
+
+    <div class="stats">
+      <div><b class="count" data-to="120">0</b><small>Receitas</small></div>
+      <div><b class="count" data-to="10">0</b><small>Prateleiras</small></div>
+      <div><b class="count" data-to="7">0</b><small>Bónus</small></div>
+    </div>
+
+    <p class="cond">Oferta de lançamento: <b>69% de desconto + 7 bónus gratuitos</b></p>
+    <a class="btn" href="#oferta">Quero a Farmácia Milenar</a>
+  </div>
+</header>
+
+<!-- INTRO -->
+<section class="intro">
+  <div class="wrap">
+    <h2>O saber que a farmácia <em>fez esquecer</em></h2>
+    <p class="sub2">Durante séculos, cada casa tinha a sua botica.</p>
+    <p>Para a tosse, havia xarope de cebola e mel. Para a barriga inchada, uma infusão de funcho. Para dormir, uma chávena de tília. Tudo feito em casa, com o que crescia no quintal.</p>
+    <p>Hoje é comprimido para tudo e a conta da farmácia não para de subir. E as receitas que passavam de mãe para filha perderam-se, porque ninguém as escreveu.</p>
+    <p class="destaque">A Farmácia Milenar reúne esse receituário guardado, organizado por prateleiras, para encontrar em segundos o remédio certo para cada situação do dia a dia.</p>
+  </div>
+</section>
+
+
+<!-- MECANISMO ÚNICO (cartões empilhados) -->
+<section class="verdeb">
+  <div class="wrap">
+    <h2>O segredo nunca esteve na planta</h2>
+    <p class="sub2">Qualquer pessoa sabe que a tília acalma. O que quase ninguém sabe é o resto, e é por isso que o chá da internet não resulta como o da avó.</p>
+    <div class="pilha">
+      <div class="chave" style="--i:0"><div class="chv-num">1.ª Chave</div><img class="chv-key" loading="lazy" decoding="async" src="img/chave.webp" alt=""><h3>A combinação</h3><div class="chv-sep">❦</div><p>As plantas que se completam, e as que nunca se devem juntar no mesmo chá.</p></div>
+      <div class="chave" style="--i:1"><div class="chv-num">2.ª Chave</div><img class="chv-key" loading="lazy" decoding="async" src="img/chave.webp" alt=""><h3>A preparação</h3><div class="chv-sep">❦</div><p>Infusão ou decocção, quanto tempo, que parte da planta: folha, flor ou raiz.</p></div>
+      <div class="chave" style="--i:2"><div class="chv-num">3.ª Chave</div><img class="chv-key" loading="lazy" decoding="async" src="img/chave.webp" alt=""><h3>O momento</h3><div class="chv-sep">❦</div><p>Quando tomar, quantas vezes por dia e durante quantos dias.</p></div>
+    </div>
+    <p class="sub2" style="margin-top:22px;margin-bottom:0">Na Farmácia Milenar, cada receita traz as 3 chaves. É isso que as avós sabiam e as listas de chás não ensinam.</p>
+  </div>
+</section>
+
+<!-- PARA QUEM É -->
+<section class="pq">
+  <div class="wrap">
+    <h2>A Farmácia Milenar é para si se…</h2>
+    <p class="sub2">Se se reconhece em pelo menos uma destas situações, este receituário foi feito para si.</p>
+    <div class="quem"><div><div class="ic">🦴</div><b>Vive com dores nas costas, nos joelhos ou nas articulações</b><p>e já não aguenta engolir anti-inflamatórios todos os dias para conseguir mexer-se.</p></div><div><div class="ic">🎈</div><b>Anda sempre com a barriga inchada, com gases ou azia</b><p>e sente o estômago pesado depois de cada refeição.</p></div><div><div class="ic">🤧</div><b>Passa o inverno de constipação em constipação</b><p>com tosse à noite, garganta arranhada e o nariz sempre entupido.</p></div><div><div class="ic">🌙</div><b>Deita-se cansado e não consegue dormir</b><p>com a cabeça a mil e os nervos à flor da pele.</p></div><div><div class="ic">🦵</div><b>Chega ao fim do dia com as pernas pesadas e os pés inchados</b><p>e sente que o corpo está a reter líquidos.</p></div><div><div class="ic">🔥</div><b>Sofre com inflamação, cólicas ou os calores da menopausa</b><p>e quer alívio sem andar sempre a recorrer a comprimidos.</p></div><div><div class="ic">🩹</div><b>Tem a pele seca, gretada, irritada ou cheia de picadas</b><p>e já gastou dinheiro em cremes que não resolveram.</p></div><div><div class="ic">💶</div><b>Está farto de deixar dinheiro na farmácia todos os meses</b><p>em remédios que resolvem hoje e voltam a ser precisos amanhã.</p></div></div>
+    <a class="btn" href="#oferta">Quero a Farmácia Milenar</a>
+  </div>
+</section>
+
+<!-- MAPA DA BOTICA -->
+<section class="mapa">
+  <div class="wrap">
+    <h2>O seu novo <em>boticário em casa</em></h2>
+    <p class="sub2">Abra a Farmácia Milenar e encontra todos os 120 remédios arrumados em 10 prateleiras, cada uma para uma parte do corpo.</p>
+    <img class="graf" src="img/mapa-botica.webp" alt="Mapa da botica: as 10 prateleiras da Farmácia Milenar ligadas a cada parte do corpo" loading="lazy" decoding="async">
+    <div class="ex">
+      <b>Imagine assim:</b> a barriga está inchada depois do almoço de domingo. Vai à prateleira <b>Barriga e digestão</b>, escolhe a <b>Infusão de Funcho e Hortelã</b> e em 10 minutos tem a chávena pronta, com as medidas certas e o momento certo para a tomar.
+    </div>
+  </div>
+</section>
+
+<!-- RECEITA POR DENTRO -->
+<section class="dentro">
+  <div class="wrap">
+    <h2>Cada receita, <em>uma página completa</em></h2>
+    <p class="sub2">Instruções passo a passo, fotos a cores, medidas de casa e o momento certo para tomar.</p>
+    <img class="graf" src="img/receita-por-dentro.webp" alt="Página de receita da Farmácia Milenar com as partes assinaladas" loading="lazy" decoding="async">
+    <a class="btn" href="#oferta">Quero a Farmácia Milenar</a>
+  </div>
+</section>
+
+<!-- NA PRÁTICA -->
+<section class="pratica">
+  <div class="wrap">
+    <h2>Veja como fica <em>na prática</em></h2>
+    <p class="sub2">Exemplos de como usar a Farmácia Milenar no dia a dia.</p>
+  </div>
+  <div class="pr-strip" id="prs"><img src="img/pratica-1.webp" alt="No telemóvel, enquanto o chá ferve" loading="lazy" decoding="async"><img src="img/pratica-2.webp" alt="No tablet, para escolher a prateleira" loading="lazy" decoding="async"><img src="img/pratica-3.webp" alt="Impressa e guardada na cozinha" loading="lazy" decoding="async"><img src="img/pratica-4.webp" alt="Em papel, para ter sempre à mão" loading="lazy" decoding="async"><img src="img/pratica-5.webp" alt="Todas as receitas no bolso" loading="lazy" decoding="async"></div>
+  <p class="pr-h">Arraste para o lado para ver mais.</p>
+</section>
+
+<!-- PRATELEIRAS (como os módulos do curso) -->
+<div class="faixa">Dentro da sua Farmácia Milenar vai encontrar:</div>
+<section style="padding-top:28px">
+  <div class="wrap">
+    <div class="prat">
+      <div class="card"><div class="img"><img src="img/sono.webp" alt="Sono, nervos e cansaço" width="520" height="347" loading="lazy" decoding="async"></div><div class="c"><b>Sono, nervos e cansaço</b><p>As chávenas de antes de deitar que a avó nunca dispensava.</p></div></div>
+      <div class="card"><div class="img"><img src="img/barriga.webp" alt="Barriga e digestão" width="520" height="347" loading="lazy" decoding="async"></div><div class="c"><b>Barriga e digestão</b><p>Para o inchaço, o peso e o almoço de domingo que caiu mal.</p></div></div>
+      <div class="card"><div class="img"><img src="img/garganta.webp" alt="Constipações e garganta" width="520" height="347" loading="lazy" decoding="async"></div><div class="c"><b>Constipações e garganta</b><p>Xaropes, gargarejos e vapores para as noites de tosse.</p></div></div>
+      <div class="card"><div class="img"><img src="img/defesas.webp" alt="Defesas no inverno" width="520" height="347" loading="lazy" decoding="async"></div><div class="c"><b>Defesas no inverno</b><p>O que se tomava em casa quando o frio chegava.</p></div></div>
+      <div class="card"><div class="img"><img src="img/dores.webp" alt="Dores e articulações" width="520" height="347" loading="lazy" decoding="async"></div><div class="c"><b>Dores e articulações</b><p>Cataplasmas e óleos para joelhos, costas e cabeça.</p></div></div>
+      <div class="card"><div class="img"><img src="img/pele.webp" alt="Pele, cortes e picadas" width="520" height="347" loading="lazy" decoding="async"></div><div class="c"><b>Pele, cortes e picadas</b><p>Unguentos de calêndula, babosa e azeite.</p></div></div>
+      <div class="card"><div class="img"><img src="img/pernas.webp" alt="Pernas cansadas e circulação" width="520" height="347" loading="lazy" decoding="async"></div><div class="c"><b>Pernas cansadas e circulação</b><p>Banhos e infusões para o fim do dia.</p></div></div>
+      <div class="card"><div class="img"><img src="img/mulher.webp" alt="Coisas de mulher" width="520" height="347" loading="lazy" decoding="async"></div><div class="c"><b>Coisas de mulher</b><p>Cólicas, inchaço e calores, à maneira antiga.</p></div></div>
+      <div class="card"><div class="img"><img src="img/boca.webp" alt="Boca, dentes e hálito" width="520" height="347" loading="lazy" decoding="async"></div><div class="c"><b>Boca, dentes e hálito</b><p>Bochechos e pós que se faziam em casa.</p></div></div>
+    </div>
+    <p style="text-align:center;margin-top:16px;color:var(--cinza)">…e a prateleira dos rins e da retenção de líquidos.</p>
+  </div>
+</section>
+
+<!-- AVALIAÇÕES: entram aqui quando houver avaliações reais de clientes (comentários como na página de referência) -->
+
+<!-- BENEFÍCIOS (grade de ícones) -->
+<section class="sab">
+  <div class="wrap">
+    <h2>Saber antigo, <em>num formato de hoje</em></h2>
+    <p class="sub2">O mesmo saber das avós, sem os problemas do caderno de receitas.</p>
+    <img class="sab-livro" src="img/livro-aberto.webp" alt="A Farmácia Milenar aberta em duas receitas: chá de tília e erva-cidreira e infusão de funcho e hortelã" loading="lazy" decoding="async">
+    <div class="sab-g">
+      <span class="sab-pill">CADA RECEITA, UMA PÁGINA</span>
+      <div class="sab-u">o caderno da avó · organizado e completo</div>
+      <div class="sab-v">120 receitas</div>
+      <div class="sab-d">em 10 prateleiras, com as 3 Chaves e o quadro de cuidados</div>
+      <div class="sab-f">No telemóvel, no tablet ou impressa na cozinha</div>
+    </div>
+    <div class="sab-box antes">
+      <div class="sab-t">✕ O CADERNO DA AVÓ</div>
+      <b>Saber guardado, mas difícil de seguir</b>
+      <ul>
+        <li>Perdia-se, molhava-se ou ficava com uma só pessoa da família</li>
+        <li>"Um bocadinho disto, uma mão-cheia daquilo"</li>
+        <li>Ninguém sabia ao certo quanto tempo deixar a ferver</li>
+        <li>Sem avisos para crianças, gravidez ou medicação</li>
+      </ul>
+    </div>
+    <div class="sab-box agora">
+      <div class="sab-t">✅ A FARMÁCIA MILENAR</div>
+      <b>O mesmo saber, pronto a usar</b>
+      <ul>
+        <li>Sempre consigo, no telemóvel, ou impressa na cozinha</li>
+        <li>Medidas de casa certas: colher, chávena, punhado</li>
+        <li>As 3 Chaves em cada receita: combinação, preparação e momento</li>
+        <li>Quadro de cuidados em todas as receitas</li>
+      </ul>
+    </div>
+    <a class="btn btn-mega btn-ic" href="#oferta"><i>🌿</i><span>Quero a Farmácia Milenar</span><small>Acesso imediato · Para sempre</small></a>
+  </div>
+</section>
+
+<!-- BÓNUS -->
+<section>
+  <div class="wrap">
+    <h2>Bónus para quem entra <em>no lançamento</em></h2>
+    <p class="sub2">Junto com a Farmácia Milenar, leva estes 7 guias sem pagar mais nada.</p>
+
+    <div class="bonus">
+      <div class="livro "><div class="lv"><img src="img/capa-c1.webp" alt="Capa do bónus Plantas Silvestres" loading="lazy" decoding="async"><i class="lomb"></i><i class="brilho"></i><i class="cant ct"></i><i class="cant cb"></i></div><i class="marc"></i></div>
+      <div><span class="tt">Bónus 1</span><h3>Guia das Plantas Silvestres</h3><p>25 plantas que crescem perto de casa: como reconhecer, quando apanhar e quais evitar.</p><div class="pr"><s>€24,00</s><span>€0,00</span></div></div>
+    </div>
+    <div class="bonus">
+      <div class="livro "><div class="lv"><img src="img/capa-c2.webp" alt="Capa do bónus Chás para Dormir" loading="lazy" decoding="async"><i class="lomb"></i><i class="brilho"></i><i class="cant ct"></i><i class="cant cb"></i></div><i class="marc"></i></div>
+      <div><span class="tt">Bónus 2</span><h3>Chás para Dormir e Acalmar</h3><p>15 misturas para a noite e para os dias de cabeça cheia.</p><div class="pr"><s>€17,00</s><span>€0,00</span></div></div>
+    </div>
+    <div class="bonus">
+      <div class="livro "><div class="lv"><img src="img/capa-c3.webp" alt="Capa do bónus A Botica no Armário" loading="lazy" decoding="async"><i class="lomb"></i><i class="brilho"></i><i class="cant ct"></i><i class="cant cb"></i></div><i class="marc"></i></div>
+      <div><span class="tt">Bónus 3</span><h3>A Botica no Armário</h3><p>O que ter sempre em casa, onde guardar e quanto tempo dura cada erva.</p><div class="pr"><s>€13,00</s><span>€0,00</span></div></div>
+    </div>
+    <div class="bonus">
+      <div class="livro "><div class="lv"><img src="img/capa-c4.webp" alt="Capa do bónus Plantas Tóxicas" loading="lazy" decoding="async"><i class="lomb"></i><i class="brilho"></i><i class="cant ct"></i><i class="cant cb"></i></div><i class="marc"></i></div>
+      <div><span class="tt">Bónus 4</span><h3>Plantas Tóxicas</h3><p>As plantas bonitas dos jardins e dos campos que nunca deve usar em casa, e as que se confundem com as medicinais.</p><div class="pr"><s>€19,00</s><span>€0,00</span></div></div>
+    </div>
+    <div class="bonus">
+      <div class="livro "><div class="lv"><img src="img/capa-c5.webp" alt="Capa do bónus Farmácia Verde" loading="lazy" decoding="async"><i class="lomb"></i><i class="brilho"></i><i class="cant ct"></i><i class="cant cb"></i></div><i class="marc"></i></div>
+      <div><span class="tt">Bónus 5</span><h3>Farmácia Verde: a horta medicinal em casa</h3><p>Como cultivar em vasos, na varanda ou no quintal as 15 plantas que mais vai usar.</p><div class="pr"><s>€17,00</s><span>€0,00</span></div></div>
+    </div>
+    <div class="bonus">
+      <div class="livro "><div class="lv"><img src="img/capa-c6.webp" alt="Capa do bónus Ervas Aromáticas" loading="lazy" decoding="async"><i class="lomb"></i><i class="brilho"></i><i class="cant ct"></i><i class="cant cb"></i></div><i class="marc"></i></div>
+      <div><span class="tt">Bónus 6</span><h3>Ervas Aromáticas</h3><p>Alecrim, tomilho, louro, hortelã e companhia: como usar as ervas da cozinha no chá e no dia a dia.</p><div class="pr"><s>€15,00</s><span>€0,00</span></div></div>
+    </div>
+    <div class="bonus">
+      <div class="livro "><div class="lv"><img src="img/capa-c7.webp" alt="Capa do bónus Oficina de Plantas" loading="lazy" decoding="async"><i class="lomb"></i><i class="brilho"></i><i class="cant ct"></i><i class="cant cb"></i></div><i class="marc"></i></div>
+      <div><span class="tt">Bónus 7</span><h3>Oficina de Plantas Medicinais</h3><p>Secar, guardar e preparar: tinturas, óleos e unguentos explicados passo a passo.</p><div class="pr"><s>€19,00</s><span>€0,00</span></div></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ACORDEÃO (como a grade do curso) -->
+<section style="background:#fff">
+  <div class="wrap">
+    <h2>Espreite as prateleiras <em>por dentro</em></h2>
+    <p class="sub2">Toque em cada prateleira para ver por dentro.</p>
+    <div class="acc"><details class="ac" open><summary><span class="ac-tag">Prateleira I</span><b>Sono, nervos e cansaço</b><small>12 receitas · N.º 001 a 012</small><span class="ac-tg"></span></summary>
+<div class="ac-body"><div class="ac-serve"><div class="ac-st">🌿 Para que serve:</div><p class="ac-trad">Usados tradicionalmente para as noites em claro, a ansiedade, os nervos à flor da pele, a cabeça que não desliga e o cansaço que não passa.</p><ul><li>Adormecer mais depressa e acordar descansado</li><li>Acalmar os nervos ao fim do dia</li><li>Ganhar ânimo nos dias de cansaço</li></ul></div>
+<div class="ac-recs"><details class="rc"><summary>Chá de Tília e Erva-Cidreira</summary><p>Para as noites inquietas. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Chá de Camomila com Mel e Limão</summary><p>Para desligar a cabeça ao fim do dia. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Leite Morno de Mel e Canela da Lareira</summary><p>Para aconchegar antes de dormir. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Almofada de Alfazema e Lúpulo</summary><p>Para perfumar a almofada e acalmar o quarto. Com as 3 Chaves: combinação, preparação e momento.</p></details><div class="ac-mais">+ 8 receitas nesta prateleira</div></div></div></details>
+<details class="ac"><summary><span class="ac-tag">Prateleira II</span><b>Barriga e digestão</b><small>12 receitas · N.º 013 a 024</small><span class="ac-tg"></span></summary>
+<div class="ac-body"><div class="ac-serve"><div class="ac-st">🌿 Para que serve:</div><p class="ac-trad">Usados tradicionalmente para o inchaço, os gases, a azia, a digestão lenta, o intestino preso ou solto e o enjoo.</p><ul><li>Aliviar o inchaço e os gases</li><li>Fazer a digestão do almoço pesado</li><li>Pôr o intestino a funcionar com suavidade</li></ul></div>
+<div class="ac-recs"><details class="rc"><summary>Infusão de Funcho e Hortelã</summary><p>Para depois do almoço pesado. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Chá de Macela da Avó</summary><p>Para a barriga pesada e o estômago às voltas. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Água de Erva-Doce para a Barriga Inchada</summary><p>Para os gases e o inchaço. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Chá de Gengibre para o Enjoo</summary><p>Para o estômago enjoado. Com as 3 Chaves: combinação, preparação e momento.</p></details><div class="ac-mais">+ 8 receitas nesta prateleira</div></div></div></details>
+<details class="ac"><summary><span class="ac-tag">Prateleira III</span><b>Constipações e garganta</b><small>12 receitas · N.º 025 a 036</small><span class="ac-tg"></span></summary>
+<div class="ac-body"><div class="ac-serve"><div class="ac-st">🌿 Para que serve:</div><p class="ac-trad">Usados tradicionalmente para a tosse da noite, a garganta arranhada, a rouquidão, o nariz entupido e os arrepios da constipação.</p><ul><li>Acalmar a tosse da noite</li><li>Suavizar a garganta arranhada</li><li>Desentupir o nariz com vapores de casa</li></ul></div>
+<div class="ac-recs"><details class="rc"><summary>Xarope de Cebola, Mel e Tomilho da Lareira</summary><p>Para a tosse da noite. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Gargarejo de Salva e Sal Grosso</summary><p>Para a garganta arranhada. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Vapor de Eucalipto e Alecrim</summary><p>Para o nariz entupido. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Mel e Limão Morno</summary><p>Para a garganta seca. Com as 3 Chaves: combinação, preparação e momento.</p></details><div class="ac-mais">+ 8 receitas nesta prateleira</div></div></div></details>
+<details class="ac"><summary><span class="ac-tag">Prateleira IV</span><b>Defesas no inverno</b><small>12 receitas · N.º 037 a 048</small><span class="ac-tg"></span></summary>
+<div class="ac-body"><div class="ac-serve"><div class="ac-st">🌿 Para que serve:</div><p class="ac-trad">Usados tradicionalmente para preparar o corpo para o frio, as constipações repetidas e a recuperação lenta depois de estar de cama.</p><ul><li>Preparar o corpo para o frio</li><li>Ter xaropes caseiros sempre na despensa</li><li>Aconchegar quem está de cama</li></ul></div>
+<div class="ac-recs"><details class="rc"><summary>Chá de Gengibre Limão e Mel</summary><p>Para aquecer por dentro nos dias frios. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Xarope de Sabugueiro da Despensa</summary><p>Para ter à mão no inverno. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Caldo de Alho e Cebola</summary><p>Para os dias em que o corpo pede conforto. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Chá de Rosa-Canina e Laranja</summary><p>Para o reforço de vitamina C. Com as 3 Chaves: combinação, preparação e momento.</p></details><div class="ac-mais">+ 8 receitas nesta prateleira</div></div></div></details>
+<details class="ac"><summary><span class="ac-tag">Prateleira V</span><b>Dores e articulações</b><small>12 receitas · N.º 049 a 060</small><span class="ac-tg"></span></summary>
+<div class="ac-body"><div class="ac-serve"><div class="ac-st">🌿 Para que serve:</div><p class="ac-trad">Usados tradicionalmente para as dores nas costas, joelhos e ombros, a rigidez de manhã, a inflamação, as pancadas e a dor de cabeça.</p><ul><li>Aliviar joelhos, costas e ombros</li><li>Fazer os seus óleos e pomadas de massagem</li><li>Acalmar a cabeça pesada</li></ul></div>
+<div class="ac-recs"><details class="rc"><summary>Cataplasma de Couve para Joelhos Cansados</summary><p>Para o joelho inchado ao fim do dia. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Óleo de Alecrim para Massajar</summary><p>Para as costas e os ombros presos. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Compressa Quente de Linhaça</summary><p>Para as dores de costas. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Saquinho de Sal Grosso Quente</summary><p>Para o pescoço e os ombros tensos. Com as 3 Chaves: combinação, preparação e momento.</p></details><div class="ac-mais">+ 8 receitas nesta prateleira</div></div></div></details>
+<details class="ac"><summary><span class="ac-tag">Prateleira VI</span><b>Pele, cortes e picadas</b><small>12 receitas · N.º 061 a 072</small><span class="ac-tg"></span></summary>
+<div class="ac-body"><div class="ac-serve"><div class="ac-st">🌿 Para que serve:</div><p class="ac-trad">Usados tradicionalmente para a pele seca e gretada, a comichão, as picadas, o escaldão, os pequenos arranhões e os lábios gretados.</p><ul><li>Cuidar da pele seca e gretada</li><li>Acalmar picadas e comichão</li><li>Fazer o unguento de calêndula da botica</li></ul></div>
+<div class="ac-recs"><details class="rc"><summary>Unguento de Calêndula da Botica</summary><p>Para a pele seca, gretada e irritada. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Babosa Fresca para o Escaldão</summary><p>Para a pele vermelha do sol. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Pasta de Bicarbonato para Picadas</summary><p>Para a comichão das picadas de mosquito. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Banho de Aveia para a Comichão</summary><p>Para a pele que pica e repuxa. Com as 3 Chaves: combinação, preparação e momento.</p></details><div class="ac-mais">+ 8 receitas nesta prateleira</div></div></div></details>
+<details class="ac"><summary><span class="ac-tag">Prateleira VII</span><b>Pernas cansadas e circulação</b><small>12 receitas · N.º 073 a 084</small><span class="ac-tg"></span></summary>
+<div class="ac-body"><div class="ac-serve"><div class="ac-st">🌿 Para que serve:</div><p class="ac-trad">Usados tradicionalmente para as pernas pesadas, os pés inchados, os tornozelos inchados e as mãos e pés sempre frios.</p><ul><li>Aliviar as pernas pesadas ao fim do dia</li><li>Desinchar pés e tornozelos</li><li>Aquecer as mãos e os pés frios</li></ul></div>
+<div class="ac-recs"><details class="rc"><summary>Banho de Pés de Alecrim e Sal Grosso</summary><p>Para os pés e as pernas pesadas ao fim do dia. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Infusão de Folha de Oliveira</summary><p>Para quem passa o dia sentado. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Compressa Fria de Hamamélis</summary><p>Para as pernas quentes e cansadas. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Duche Alternado Quente e Frio</summary><p>Para acordar as pernas pesadas. Com as 3 Chaves: combinação, preparação e momento.</p></details><div class="ac-mais">+ 8 receitas nesta prateleira</div></div></div></details>
+<details class="ac"><summary><span class="ac-tag">Prateleira VIII</span><b>Coisas de mulher</b><small>12 receitas · N.º 085 a 096</small><span class="ac-tg"></span></summary>
+<div class="ac-body"><div class="ac-serve"><div class="ac-st">🌿 Para que serve:</div><p class="ac-trad">Usados tradicionalmente para as cólicas do mês, o inchaço antes do período, a irritação da TPM e os calores da menopausa.</p><ul><li>Aliviar as cólicas do mês</li><li>Acalmar os calores e a irritação</li><li>Desinchar a barriga antes do período</li></ul></div>
+<div class="ac-recs"><details class="rc"><summary>Chá de Camomila e Gengibre para as Cólicas</summary><p>Para os dias difíceis do mês. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Botija Quente com Alfazema</summary><p>Para aquecer a barriga nas cólicas. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Chá de Salva para os Calores</summary><p>Para os afrontamentos da menopausa. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Chá de Funcho e Canela para o Inchaço</summary><p>Para a barriga inchada antes do período. Com as 3 Chaves: combinação, preparação e momento.</p></details><div class="ac-mais">+ 8 receitas nesta prateleira</div></div></div></details>
+<details class="ac"><summary><span class="ac-tag">Prateleira IX</span><b>Boca, dentes e hálito</b><small>12 receitas · N.º 097 a 108</small><span class="ac-tg"></span></summary>
+<div class="ac-body"><div class="ac-serve"><div class="ac-st">🌿 Para que serve:</div><p class="ac-trad">Usados tradicionalmente para a gengiva sensível e inflamada, as aftas, o mau hálito e para aguentar a dor de dente até ao dentista.</p><ul><li>Cuidar da gengiva sensível</li><li>Ter hálito fresco depois das refeições</li><li>Aguentar uma dor de dente até ao dentista</li></ul></div>
+<div class="ac-recs"><details class="rc"><summary>Bochecho de Água e Sal</summary><p>Para a gengiva sensível. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Bochecho de Salva para a Gengiva</summary><p>Para a gengiva inflamada. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Cravinho para a Dor de Dente</summary><p>Para aguentar até ao dentista. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Bochecho de Camomila para Aftas</summary><p>Para as aftas que doem a comer. Com as 3 Chaves: combinação, preparação e momento.</p></details><div class="ac-mais">+ 8 receitas nesta prateleira</div></div></div></details>
+<details class="ac"><summary><span class="ac-tag">Prateleira X</span><b>Rins e retenção de líquidos</b><small>12 receitas · N.º 109 a 120</small><span class="ac-tg"></span></summary>
+<div class="ac-body"><div class="ac-serve"><div class="ac-st">🌿 Para que serve:</div><p class="ac-trad">Usados tradicionalmente para a retenção de líquidos, o corpo inchado e pesado e para ajudar a beber mais água.</p><ul><li>Ajudar o corpo a largar os líquidos</li><li>Desinchar com infusões leves</li><li>Beber mais água sem custo</li></ul></div>
+<div class="ac-recs"><details class="rc"><summary>Chá de Pés de Cereja</summary><p>Para a retenção de líquidos. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Barbas de Milho da Avó</summary><p>Para a sensação de inchaço. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Chá de Dente-de-Leão da Primavera</summary><p>Para desinchar. Com as 3 Chaves: combinação, preparação e momento.</p></details><details class="rc"><summary>Água de Salsa e Limão</summary><p>Para a água que se acumula. Com as 3 Chaves: combinação, preparação e momento.</p></details><div class="ac-mais">+ 8 receitas nesta prateleira</div></div></div></details></div>
+  </div>
+</section>
+
+<!-- PREÇO -->
+<section id="oferta">
+  <div class="wrap">
+    <div class="pac">
+      <h2 class="pac-t">A sua Botica completa</h2>
+      <div class="pac-s">🌿 120 receitas de botica · 7 bónus · acesso para sempre</div>
+      <span class="pac-pill">PACOTE COMPLETO</span>
+      <ol class="pac-l"><li><em>1</em><span><b>Farmácia Milenar</b><small>120 receitas de botica com as 3 Chaves</small></span><s>€49,00</s></li><li><em>2</em><span><b>Guia das Plantas Silvestres</b><small>Bónus 1</small></span><s>€24,00</s></li><li><em>3</em><span><b>Chás para Dormir e Acalmar</b><small>Bónus 2</small></span><s>€17,00</s></li><li><em>4</em><span><b>A Botica no Armário</b><small>Bónus 3</small></span><s>€13,00</s></li><li><em>5</em><span><b>Plantas Tóxicas</b><small>Bónus 4</small></span><s>€19,00</s></li><li><em>6</em><span><b>Farmácia Verde</b><small>Bónus 5</small></span><s>€17,00</s></li><li><em>7</em><span><b>Ervas Aromáticas</b><small>Bónus 6</small></span><s>€15,00</s></li><li><em>8</em><span><b>Oficina de Plantas Medicinais</b><small>Bónus 7</small></span><s>€19,00</s></li></ol>
+      <div class="pac-tot">Valor de tudo em separado: <s>€173,00</s></div>
+    </div>
+    <div class="pc">
+      <span class="pc-pill">OFERTA DE LANÇAMENTO</span>
+      <div class="pc-u">um acesso · pagamento único</div>
+      <div class="pc-v">por €9,90</div>
+      <div class="pc-d">120 receitas + 7 bónus</div>
+      <div class="pc-de">Preço normal €31,90 · hoje com 69% de desconto</div>
+    </div>
+    <div class="inc">
+      <div class="inc-t">✅ INCLUÍDO NO PACOTE</div>
+      <b>Farmácia Milenar + 7 bónus</b>
+      <ul><li>120 receitas organizadas em 10 prateleiras</li><li>As 3 Chaves da Botica em cada receita</li><li>Quadro de cuidados em todas as receitas</li><li>Acesso imediato e para sempre</li></ul>
+    </div>
+    <a class="btn" href="https://pay.hotmart.com/T108804855Y?checkoutMode=10">Quero a Farmácia Milenar</a>
+    <div class="selos"><span>🛡️ Pagamento seguro</span><span>⏱️ Acesso imediato</span><span>↩️ Garantia de 14 dias</span></div>
+    <span class="pay" role="img" aria-label="Pagamento com Visa, Mastercard, Multibanco, MB WAY, Apple Pay, Google Pay e Klarna"></span>
+  </div>
+</section>
+
+<!-- GARANTIA (o selo será trocado pela imagem enviada) -->
+<section style="padding-top:10px">
+  <div class="wrap">
+    <div class="gar">
+      <img class="garimg" loading="lazy" decoding="async" src="img/garantia.webp" alt="Garantia de 14 dias ou o seu dinheiro de volta" width="180" height="166">
+      <div>
+        <h3>Garantia incondicional de 14 dias</h3>
+        <p>Tem 14 dias para explorar a Farmácia Milenar com calma. Se não for para si, basta pedir e devolvemos 100% do valor, sem perguntas e sem burocracia.</p>
+      </div>
+    </div>
+    <a class="btn" href="#oferta">Quero a Farmácia Milenar</a>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section style="background:#fff">
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Como recebo a Farmácia Milenar?</summary><p>Assim que o pagamento é confirmado, recebe no e-mail o acesso a tudo: as 120 receitas e os 7 bónus.</p></details>
+    <details><summary>Em que é diferente das receitas que se encontram na internet?</summary><p>As listas da internet dizem qual planta usar. A Farmácia Milenar traz, em cada receita, as 3 Chaves da Botica: a combinação certa, a preparação certa e o momento certo de tomar.</p></details>
+    <details><summary>Consigo ver no telemóvel?</summary><p>Sim. Abre no telemóvel, no tablet ou no computador, e pode imprimir as receitas que quiser ter na cozinha.</p></details>
+    <details><summary>As plantas são difíceis de arranjar?</summary><p>Não. Usam-se ervas e ingredientes comuns: da cozinha, do quintal, do supermercado ou da ervanária.</p></details>
+    <details><summary>Preciso de experiência ou de utensílios especiais?</summary><p>Não. As medidas são de casa (colher, chávena, punhado) e os utensílios são os que já tem na cozinha.</p></details>
+    <details><summary>Os remédios caseiros substituem o médico?</summary><p>Não. A Farmácia Milenar reúne saber tradicional para as pequenas maleitas do dia a dia. Em caso de doença, fale sempre com o seu médico ou farmacêutico.</p></details>
+    <details><summary>Posso usar com crianças, na gravidez ou se tomo medicação?</summary><p>Cada receita traz um quadro de cuidados. Nestes casos, fale primeiro com o seu médico ou farmacêutico antes de usar qualquer preparado.</p></details>
+    <details><summary>Durante quanto tempo tenho acesso?</summary><p>Para sempre. Paga uma vez e tudo fica consigo.</p></details>
+    <details><summary>Há mensalidades ou pagamentos escondidos?</summary><p>Não. É um pagamento único de €9,90.</p></details>
+    <details><summary>Os 7 bónus estão incluídos no preço?</summary><p>Sim. Entram todos na oferta de lançamento, sem pagar mais nada.</p></details>
+    <details><summary>Que formas de pagamento aceitam?</summary><p>Cartão, MB WAY, Multibanco, Apple Pay, Google Pay e Klarna.</p></details>
+    <details><summary>Como funciona a garantia de 14 dias?</summary><p>Se nos primeiros 14 dias achar que não é para si, basta pedir o reembolso e devolvemos 100% do valor, sem perguntas.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Farmácia Milenar · Todos os direitos reservados.</p>
+    <p style="margin-top:8px">A Farmácia Milenar reúne conhecimento tradicional e popular sobre plantas e preparados caseiros, com fins informativos. Não substitui aconselhamento médico, diagnóstico ou tratamento. Consulte sempre um profissional de saúde.</p>
+    <p style="margin-top:8px">Este site não faz parte do Facebook nem da Meta Platforms, Inc.</p>
+  </div>
+</footer>
+<script>
+(function(){
+  var els=document.querySelectorAll('section h2, .card, .bonus, .quem>div, .vs-col, .preco, .gar');
+  els.forEach(function(e){e.classList.add('rv')});
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.15});
+  els.forEach(function(e){io.observe(e)});
+  var cs=document.querySelectorAll('.count');
+  var io2=new IntersectionObserver(function(en){en.forEach(function(x){if(!x.isIntersecting)return;var el=x.target,to=+el.dataset.to,t0=null;
+    function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1200,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(step)}
+    requestAnimationFrame(step);io2.unobserve(el)})},{threshold:.5});
+  cs.forEach(function(c){io2.observe(c)});
+})();
+</script>
+<script>document.querySelectorAll('.btn').forEach(function(b){b.addEventListener('touchstart',function(){b.classList.add('tap');setTimeout(function(){b.classList.remove('tap')},700)},{passive:true})});</script>
+<script>
+(function(){var c=document.getElementById('car');if(!c)return;var t=c.querySelector('.car-t'),d=c.querySelectorAll('.car-d button'),n=d.length,i=0,tm,x0=null;
+function go(k){i=(k+n)%n;t.style.transform='translateX('+(-100*i)+'%)';d.forEach(function(b,j){b.classList.toggle('on',j==i)});}
+function play(){clearInterval(tm);tm=setInterval(function(){go(i+1)},2500);}
+d.forEach(function(b,j){b.onclick=function(){go(j);play();}});
+c.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+c.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0;if(Math.abs(dx)>35){go(i+(dx<0?1:-1));play();}x0=null;});
+c.addEventListener('mousedown',function(e){x0=e.clientX});c.addEventListener('mouseup',function(e){if(x0===null)return;var dx=e.clientX-x0;if(Math.abs(dx)>35){go(i+(dx<0?1:-1));play();}x0=null;});
+play();})();
+</script>
+</body>
+</html>
